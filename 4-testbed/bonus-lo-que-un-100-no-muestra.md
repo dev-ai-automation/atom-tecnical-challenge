@@ -26,7 +26,9 @@ En [E1](evaluaciones/E1-emergencia-y-cambio-de-agente/), "Auxilio inmediato" obt
 
 También pasó al revés. En [E2](evaluaciones/E2-no-registrar-y-taller-caido/) y [E1D](evaluaciones/E1D-catalogo-caido/) bajó el puntaje por el guion, aunque el agente hizo lo correcto.
 
-## 2. Cinco capas
+## 2. Cinco capas que se complementan
+
+Cada capa mira algo distinto. No todos los cambios pasaron por las cinco; [las 58 pruebas](pruebas.md) dicen cuáles faltan por repetir desde Atom.
 
 | Capa | Qué revisa | Qué atrapó |
 |---|---|---|

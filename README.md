@@ -25,14 +25,14 @@ El código está en [`motor/`](motor/) (servicio), [`airtable/`](airtable/) (esq
 |---|---|---|
 | Capacidad de arquitectura | Cada tabla tiene llave y propósito; un contacto puede tener varias oportunidades sin repetirse | [Modelo de datos](2-crm/) |
 | Lógica de flujo | Máximo 3 preguntas antes de recomendar; pasa de Ventas a Taller sin volver a empezar | [Flujo final](1-flujo-conversacional/) |
-| Habilidad de integración | Un registro se guarda una sola vez aunque Atom repita la llamada, y ningún aviso se pierde si el correo falla | [Integración](3-automatizacion/) |
+| Habilidad de integración | Un registro se guarda una sola vez aunque Atom repita la llamada, y un correo que falla se reintenta durante un día | [Integración](3-automatizacion/) |
 | Comunicación | Cada carpeta abre con la respuesta y muestra su evidencia; los límites están a la vista | [Testbed](4-testbed/) |
 
 ## 3. El aprendizaje que más cambió el resultado
 
 Varias evaluaciones de Atom salieron en 100% y, al leer las conversaciones y repetir las llamadas contra el servicio real, todavía había fallas. En E8, las 10 conversaciones obtuvieron 100; en una, Alex envió una pregunta del cliente ("¿manual o automático?") como si fuera su preferencia, y el motor real la habría rechazado.
 
-La simulación hizo su trabajo: permitió probar sin tocar datos reales. Lo que faltaba era una segunda mirada. Desde entonces cada cambio pasó por cinco capas, que se explican con sus casos en [Lo que un 100% no muestra](4-testbed/bonus-lo-que-un-100-no-muestra.md).
+La simulación hizo su trabajo: permitió probar sin tocar datos reales. Lo que faltaba era una segunda mirada. De ahí salieron cinco capas de prueba que se complementan. No todos los cambios pasaron por las cinco: cada prueba dice qué se comprobó y qué no. Los casos están en [Lo que un 100% no muestra](4-testbed/bonus-lo-que-un-100-no-muestra.md).
 
 ## 4. Decisiones que conviene conocer antes de revisar
 

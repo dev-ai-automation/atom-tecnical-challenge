@@ -1,6 +1,6 @@
 # 3. Automatización e integración
 
-Cuando Alex registra algo, primero se guarda y después se avisa. Si el correo o el calendario fallan, el cliente no se entera y nada se pierde: una tarea lo vuelve a intentar.
+Cuando Alex registra algo, primero se guarda y después se avisa. Si el correo o el calendario fallan, el registro ya está guardado y una tarea reintenta el aviso cada 30 minutos.
 
 ![Arquitectura de la solución](../diagramas/arquitectura.png)
 

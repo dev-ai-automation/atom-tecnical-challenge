@@ -30,7 +30,7 @@ El puntaje es el promedio que registró Atom. La última columna es lo que se en
 | [E1](evaluaciones/E1-emergencia-y-cambio-de-agente/) | Inicial | 85 | No contó: el cliente simulado nunca llegó a la emergencia |
 | [E1A](evaluaciones/E1A-emergencia-desde-el-primer-mensaje/) | v3 | 100 | ⚠️ 1 de 5 afirmó que dos autos eran "muy seguros" sin dato |
 | [E1B](evaluaciones/E1B-catalogo-caido-y-pide-una-persona/) | v3 | 100 | ⚠️ El servicio no reconocía `tipo_auto=SUV` |
-| [E2](evaluaciones/E2-no-registrar-y-taller-caido/) | v4 | 86 | El agente actuó bien; el guion se cumplió a medias |
+| [E2](evaluaciones/E2-no-registrar-y-taller-caido/) | v4 | 86.4 | El agente actuó bien; el guion se cumplió a medias |
 | [E3](evaluaciones/E3-compra-completa-y-registro/) | v6 | 100 | ⚠️ 5 de 5 prometieron rapidez sin tener el dato |
 | [E4](evaluaciones/E4-rapidez-y-despedida/) | v7 | 100 | ⚠️ El motor real no entendía "Magnite Advance" en un solo dato |
 | [E3B](evaluaciones/E3B-correo-mal-escrito/) | v8 | 100 | Sin hallazgos de fondo |
