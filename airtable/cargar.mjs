@@ -130,11 +130,18 @@ async function crearEsquema() {
 const LLAVE = Object.fromEntries(Object.entries(ESQUEMA).map(([nombre, campos]) => [nombre, Object.keys(campos)[0]]));
 const vacio = (v) => (v === undefined || v === '' || v === false ? null : v);
 const igual = (a, b) => vacio(a) === vacio(b);
-const mostrarDato = (campo, v) => (campo === 'correo' && vacio(v) !== null ? '(correo oculto)' : v);
+// Ningún mensaje muestra correos, vengan del campo que vengan o de una respuesta de la API.
+const ocultar = (t) => String(t).replace(/[^\s"'<>@:]+@[^\s"'<>@]+\.[a-z]{2,}/gi, '(correo oculto)');
 
 // En el repositorio los asesores usan example.com. Con infra/entorno.sh, cada uno es un alias del buzón real: cuenta+asesor1@dominio.
 const entorno = new URL('../infra/entorno.sh', import.meta.url);
-const cuenta = existsSync(entorno) ? /^CUENTA=(["']?)([\w.+-]+@(?!example\.com)[\w-]+(?:\.[\w-]+)+)\1(?=\s|$)/m.exec(readFileSync(entorno, 'utf8'))?.[2] : null;
+// Solo se acepta una línea CUENTA= completa y con un dominio real; cualquier otra cosa cuenta como no configurada.
+const leerCuenta = (contenido) => {
+  const lineas = contenido.split(/\r?\n/).filter((l) => /^\s*(export\s+)?CUENTA=/.test(l));
+  const correo = lineas.length === 1 && /^CUENTA=(["']?)([\w+-]+(?:\.[\w+-]+)*@(?:[a-z\d](?:[a-z\d-]*[a-z\d])?\.)+[a-z]{2,})\1(?:\s+#.*)?\s*$/i.exec(lineas[0])?.[2];
+  return correo && !/[@.]example\.(com|org|net)$/i.test(correo) ? correo : null;
+};
+const cuenta = existsSync(entorno) ? leerCuenta(readFileSync(entorno, 'utf8')) : null;
 const buzon = (correo) => (cuenta ? cuenta.replace('@', `+${correo.split('@')[0]}@`) : correo);
 
 // Estado deseado = Excel (original) + ajustes registrados.
@@ -202,24 +209,31 @@ async function sincronizar(tablas, { original, final }) {
         return idDe[destino][x];
       });
     };
-    const cambios = [];
+    const cambios = [], porEnlazar = [];
     for (const fila of final[n]) {
       const real = plano[n][fila[llave]];
       const antes = original[n]?.find((f) => f[llave] === fila[llave]);
       const campos = {};
       for (const [campo, v] of Object.entries(fila)) {
         if (campo === llave || igual(real?.[campo], v)) continue;
-        if (!real || igual(real[campo], antes?.[campo])) campos[campo] = valor(campo, v ?? null);
-        else conflictos.push(`${n}.${fila[llave]}.${campo}: Airtable tiene "${mostrarDato(campo, real[campo])}", se esperaba escribir "${mostrarDato(campo, v)}"`);
+        const libre = !real || igual(real[campo], antes?.[campo]);
+        // Una ficha que reemplaza a otra que aún no existe se enlaza después de crear ambas.
+        if (libre && v && ESQUEMA[n][campo].enlaceA === n && !idDe[n][v]) porEnlazar.push([fila[llave], campo, v]);
+        else if (libre) campos[campo] = valor(campo, v ?? null);
+        else conflictos.push(`${n}.${fila[llave]}.${campo}: Airtable tiene "${real[campo]}", se esperaba escribir "${v}"`);
       }
       if (!real || Object.keys(campos).length) cambios.push({ [llave]: fila[llave], ...campos });
     }
-    for (let i = 0; i < cambios.length; i += 10) {
-      const r = await api('PATCH', `${BASE}/${tablas[n].id}`, {
-        performUpsert: { fieldsToMergeOn: [llave] }, typecast: true, records: cambios.slice(i, i + 10).map((fields) => ({ fields })),
-      });
-      for (const x of r.records) idDe[n][x.fields[llave]] = x.id;
-    }
+    const escribir = async (lista) => {
+      for (let i = 0; i < lista.length; i += 10) {
+        const r = await api('PATCH', `${BASE}/${tablas[n].id}`, {
+          performUpsert: { fieldsToMergeOn: [llave] }, typecast: true, records: lista.slice(i, i + 10).map((fields) => ({ fields })),
+        });
+        for (const x of r.records) idDe[n][x.fields[llave]] = x.id;
+      }
+    };
+    await escribir(cambios);
+    await escribir(porEnlazar.map(([clave, campo, v]) => ({ [llave]: clave, [campo]: valor(campo, v) })));
     console.log(`${n}: ${final[n].length} filas, ${cambios.length} creadas o actualizadas`);
   }
   return conflictos;
@@ -234,7 +248,7 @@ async function verificar(tablas, final) {
     for (const fila of filas) {
       const real = plano[n][fila[LLAVE[n]]];
       if (!real) { errores.push(`${n}: falta ${fila[LLAVE[n]]}`); continue; }
-      for (const [campo, v] of Object.entries(fila)) if (!igual(real[campo], v)) errores.push(`${n}.${fila[LLAVE[n]]}.${campo}: "${mostrarDato(campo, real[campo])}" != "${mostrarDato(campo, v)}"`);
+      for (const [campo, v] of Object.entries(fila)) if (!igual(real[campo], v)) errores.push(`${n}.${fila[LLAVE[n]]}.${campo}: "${real[campo]}" != "${v}"`);
     }
   }
   for (const [n, campos] of Object.entries(ESQUEMA)) {
@@ -251,19 +265,21 @@ async function verificar(tablas, final) {
 
 const json = (archivo) => JSON.parse(readFileSync(new URL(archivo, import.meta.url), 'utf8'));
 const estado = combinar(json('./catalogo.json'), json('./ajustes.json'), json('./postventa.json'), json('./motor.json'), json('./clientes.json'));
-let tablas;
-let conflictos = [];
-if (process.argv.includes('--verificar')) tablas = await leerTablas();
-else if (!cuenta) {
+const soloLectura = process.argv.includes('--verificar');
+if (!soloLectura && !cuenta) {
   // Sin la cuenta real, una fila nueva o sin correo recibiría una dirección de ejemplo y los avisos no llegarían a nadie.
-  console.error('Falta CUENTA en infra/entorno.sh (ver infra/entorno.ejemplo.sh): no se escribió nada. Para solo revisar: node airtable/cargar.mjs --verificar');
+  console.error('Falta una CUENTA válida en infra/entorno.sh (ver infra/entorno.ejemplo.sh): no se escribió nada. Para solo revisar: node airtable/cargar.mjs --verificar');
   process.exit(1);
-} else {
-  tablas = await crearEsquema();
-  conflictos = await sincronizar(tablas, estado);
 }
-if (conflictos.length) console.log(`EDITADOS A MANO, no se tocaron (${conflictos.length}):\n${conflictos.join('\n')}`);
-const errores = await verificar(tablas, estado.final);
-console.log(errores.length ? `DIFERENCIAS (${errores.length}):\n${errores.join('\n')}` : 'Verificación correcta: esquema, tipos, enlaces y datos coinciden');
+try {
+  const tablas = soloLectura ? await leerTablas() : await crearEsquema();
+  const conflictos = soloLectura ? [] : await sincronizar(tablas, estado);
+  if (conflictos.length) console.log(ocultar(`EDITADOS A MANO, no se tocaron (${conflictos.length}):\n${conflictos.join('\n')}`));
+  const errores = await verificar(tablas, estado.final);
+  console.log(ocultar(errores.length ? `DIFERENCIAS (${errores.length}):\n${errores.join('\n')}` : 'Verificación correcta: esquema, tipos, enlaces y datos coinciden'));
+  process.exitCode = errores.length ? 1 : 0;
+} catch (e) {
+  console.error(ocultar(`No se completó: ${e.message}`));
+  process.exitCode = 1;
+}
 console.log(`Llamadas API usadas: ${uso.llamadas}`);
-process.exitCode = errores.length ? 1 : 0;
