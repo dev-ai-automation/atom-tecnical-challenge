@@ -58,13 +58,14 @@ const asesores = (b) => b.filas[b.tablas.find((x) => x.name === 'Asesores').id];
 test('sin una cuenta válida no llama a Airtable', (t) => {
   const p = preparar(t);
   const invalidas = [null, '', 'CUENTA=', 'CUENTA=sinarroba', 'CUENTA=a@example.com', 'CUENTA=a@EXAMPLE.COM', 'CUENTA=a@sub.Example.com', 'CUENTA=a..b@dominio.mx',
-    'CUENTA=a@-dominio.mx', 'CUENTA="a@dominio.mx', 'CUENTA=a@dominio.mx basura', 'CUENTA=a@dominio.mx\nCUENTA='];
+    'CUENTA=a@-dominio.mx', 'CUENTA="a@dominio.mx', 'CUENTA=a@dominio.mx basura', 'CUENTA=a@dominio.mx\nCUENTA=', 'CUENTA=a@dominio.mx\nreadonly CUENTA=',
+    'CUENTA=a@dominio.invalid', `CUENTA=a@${'d'.repeat(64)}.mx`];
   for (const c of invalidas) {
     p.cuenta(c);
     const r = p.correr();
     assert.equal(r.codigo, 1, c);
     assert.equal(r.salida, '', c);
-    assert.match(r.error, /^Falta una CUENTA válida en infra\/entorno\.sh .*no se escribió nada/, c);
+    assert.match(r.error, /CUENTA/.test(c) ? /^No es válida la CUENTA en infra\/entorno\.sh .*no se escribió nada/ : /^Falta CUENTA en infra\/entorno\.sh .*no se escribió nada/, c);
     assert.equal(p.base(), null, c);
   }
 });
@@ -109,6 +110,18 @@ test('ni los conflictos ni los errores de la API muestran correos', (t) => {
   assert.match(conflicto.salida, /EDITADOS A MANO, no se tocaron \(2\)/);
   assert.doesNotMatch(conflicto.salida + conflicto.error, /@/);
   assert.deepEqual(p.base(), b);
+  // Un correo mal escrito tampoco se muestra, y el folio de una ficha sí se puede leer.
+  const ficha = b.filas[b.tablas.find((x) => x.name === 'Fichas').id].find((f) => f.fields.ficha_id === 'vw-virtus@2130b05a');
+  for (const correo of ['ana@empresa', 'ana@empresa,mx', 'info@пример.рф']) {
+    asesores(b)[0].fields.correo = correo;
+    ficha.fields.estado = 'Editado';
+    p.guardar(b);
+    for (const args of [[], ['--verificar']]) {
+      const r = p.correr(args);
+      assert.ok(!r.salida.includes(correo), correo);
+      assert.match(r.salida, /Fichas\.vw-virtus@2130b05a\.estado: .*"Editado"/);
+    }
+  }
   delete asesores(b)[1].fields.correo;
   p.guardar(b);
   const falla = p.correr([], { FALLA: 'yo.mero+asesor2@dominio.mx' });
