@@ -7,7 +7,7 @@ Una integración se nota cuando falla. Aquí está lo que ocurre en cada caso.
 | Atom repite la misma llamada | Se reconoce y se responde lo mismo. No se crea otro folio |
 | El cliente pide lo mismo dos veces | Recibe su registro existente y el nombre de su especialista |
 | Dos registros compiten por el mismo turno | Se guarda uno; el otro vuelve a leer el turno y sigue |
-| Gmail o Calendar no responden | El registro ya está guardado. La tarea lo reintenta cada 30 minutos. El correo, hasta 48 veces (un día); después queda como "Fallida" y visible en el CRM. La cita, mientras su fecha no haya pasado |
+| Gmail o Calendar no responden | El registro ya está guardado. La tarea vuelve a intentarlo cada 30 minutos. El correo al asesor, hasta 48 intentos en total (alrededor de un día); después queda como "Fallida" y visible en el CRM. La cita, solo mientras su fecha no haya pasado y el caso siga abierto |
 | Airtable no responde | La conversación no se afecta: Alex lee de Firestore |
 | Alguien borra versiones del catálogo por error | Si falta más de 20%, no se publica y sigue la versión anterior |
 | Un registro no cambió | No se gasta ninguna llamada a Airtable |

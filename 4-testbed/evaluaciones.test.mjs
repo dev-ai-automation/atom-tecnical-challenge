@@ -6,7 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 test('los puntajes publicados coinciden con las conversaciones exportadas', () => {
   const raiz = new URL('./evaluaciones/', import.meta.url);
   const reporte = readFileSync(new URL('./README.md', import.meta.url), 'utf8');
-  const carpetas = readdirSync(raiz);
+  const carpetas = readdirSync(raiz, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
   let conversaciones = 0, perfectas = 0, conHallazgo = 0;
   assert.equal(carpetas.length, 16);
   for (const carpeta of carpetas) {

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1352" viewBox="0 0 1600 1352" role="img" aria-labelledby="title desc" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" fill="#1B2430">
   <title id="title">Catálogo y motor: qué se recomendó y por qué</title>
-  <desc id="desc">Las ocho tablas son adicionales. Decisiones conserva por conversación el perfil, el margen, las razones, el resultado y un vínculo obligatorio con Pesos. Si la conversación termina en una pregunta, puede quedar sin ganadora. Cada decisión admite como máximo una marca ganadora y guarda tres listas de vínculos con Estrategias GTM, Versiones y Fichas. Cada lista puede estar vacía o contener uno o más registros. Una estrategia puede aplicarse a una marca o a todas. Cada versión pertenece a una marca y apunta a su ficha actual. Una ficha puede reemplazar a otra. Cada ajuste documenta los valores anterior y nuevo, la hipótesis, la evidencia y el resultado. Sus vínculos con la ficha y la versión son opcionales. Señales no tiene enlaces.</desc>
+  <desc id="desc">Las ocho tablas son adicionales. Decisiones conserva por conversación el perfil, el margen, las razones, el resultado y un vínculo opcional con Pesos. Si la conversación termina en una pregunta, puede quedar sin ganadora. Cada decisión admite como máximo una marca ganadora y guarda tres listas de vínculos con Estrategias GTM, Versiones y Fichas. Cada lista puede estar vacía o contener uno o más registros. Una estrategia puede aplicarse a una marca o a todas. Cada versión pertenece a una marca y apunta a su ficha actual. Una ficha puede reemplazar a otra. Cada ajuste documenta los valores anterior y nuevo, la hipótesis, la evidencia y el resultado. Sus vínculos con la ficha y la versión son opcionales. Señales no tiene enlaces.</desc>
   <defs>
     <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="12" refY="7" orient="auto">
       <path d="M0 0 L12 7 L0 14 Z" fill="#5B6673"/>
@@ -80,7 +80,7 @@
     <text x="344" y="449">0..N</text><text x="706" y="563">N</text>
     <text x="816" y="449">0..1</text><text x="816" y="563">N</text>
     <text x="964" y="449">1</text><text x="1296" y="563">N</text>
-    <text x="422" y="707">1</text><text x="592" y="707">N</text>
+    <text x="422" y="707">0..1</text><text x="592" y="707">N</text>
     <text x="994" y="707">N</text><text x="1140" y="707">0..N</text>
     <text x="726" y="891">N</text><text x="726" y="1005">0..N</text>
     <text x="1296" y="891">N</text><text x="906" y="1005">1</text>

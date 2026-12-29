@@ -25,7 +25,7 @@ El código está en [`motor/`](motor/) (servicio), [`airtable/`](airtable/) (esq
 |---|---|---|
 | Capacidad de arquitectura | Cada tabla tiene llave y propósito; un contacto puede tener varias oportunidades sin repetirse | [Modelo de datos](2-crm/) |
 | Lógica de flujo | Máximo 3 preguntas antes de recomendar; pasa de Ventas a Taller sin volver a empezar | [Flujo final](1-flujo-conversacional/) |
-| Habilidad de integración | Un registro se guarda una sola vez aunque Atom repita la llamada, y un correo que falla se reintenta durante un día | [Integración](3-automatizacion/) |
+| Habilidad de integración | Un registro se guarda una sola vez aunque Atom repita la llamada, y un correo que falla se intenta hasta 48 veces, alrededor de un día | [Integración](3-automatizacion/) |
 | Comunicación | Cada carpeta abre con la respuesta y muestra su evidencia; los límites están a la vista | [Testbed](4-testbed/) |
 
 ## 3. El aprendizaje que más cambió el resultado
