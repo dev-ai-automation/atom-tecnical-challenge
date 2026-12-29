@@ -1,7 +1,7 @@
 // Crea el esquema del motor en Airtable y carga el catálogo. Se puede repetir sin duplicar:
 // solo escribe un dato si Airtable aún tiene el valor original, así no pisa lo editado a mano.
 // catalogo.json es el Excel tal cual; ajustes.json guarda cada corrección con su evidencia.
-// Uso: node airtable/cargar.mjs            (esquema + catálogo)
+// Uso: node airtable/cargar.mjs            (esquema + catálogo; pide la cuenta de infra/entorno.sh)
 //      node airtable/cargar.mjs --verificar (solo lectura: compara Airtable con catalogo.json)
 // El token se lee de la variable de usuario AIRTABLE_PAT y nunca se imprime.
 import { existsSync, readFileSync } from 'node:fs';
@@ -130,10 +130,11 @@ async function crearEsquema() {
 const LLAVE = Object.fromEntries(Object.entries(ESQUEMA).map(([nombre, campos]) => [nombre, Object.keys(campos)[0]]));
 const vacio = (v) => (v === undefined || v === '' || v === false ? null : v);
 const igual = (a, b) => vacio(a) === vacio(b);
+const mostrarDato = (campo, v) => (campo === 'correo' && vacio(v) !== null ? '(correo oculto)' : v);
 
 // En el repositorio los asesores usan example.com. Con infra/entorno.sh, cada uno es un alias del buzón real: cuenta+asesor1@dominio.
 const entorno = new URL('../infra/entorno.sh', import.meta.url);
-const cuenta = existsSync(entorno) ? /^CUENTA=(\S+)/m.exec(readFileSync(entorno, 'utf8'))?.[1] : null;
+const cuenta = existsSync(entorno) ? /^CUENTA=(["']?)([\w.+-]+@(?!example\.com)[\w-]+(?:\.[\w-]+)+)\1(?=\s|$)/m.exec(readFileSync(entorno, 'utf8'))?.[2] : null;
 const buzon = (correo) => (cuenta ? cuenta.replace('@', `+${correo.split('@')[0]}@`) : correo);
 
 // Estado deseado = Excel (original) + ajustes registrados.
@@ -209,7 +210,7 @@ async function sincronizar(tablas, { original, final }) {
       for (const [campo, v] of Object.entries(fila)) {
         if (campo === llave || igual(real?.[campo], v)) continue;
         if (!real || igual(real[campo], antes?.[campo])) campos[campo] = valor(campo, v ?? null);
-        else conflictos.push(`${n}.${fila[llave]}.${campo}: Airtable tiene "${real[campo]}", se esperaba escribir "${v}"`);
+        else conflictos.push(`${n}.${fila[llave]}.${campo}: Airtable tiene "${mostrarDato(campo, real[campo])}", se esperaba escribir "${mostrarDato(campo, v)}"`);
       }
       if (!real || Object.keys(campos).length) cambios.push({ [llave]: fila[llave], ...campos });
     }
@@ -233,7 +234,7 @@ async function verificar(tablas, final) {
     for (const fila of filas) {
       const real = plano[n][fila[LLAVE[n]]];
       if (!real) { errores.push(`${n}: falta ${fila[LLAVE[n]]}`); continue; }
-      for (const [campo, v] of Object.entries(fila)) if (!igual(real[campo], v)) errores.push(`${n}.${fila[LLAVE[n]]}.${campo}: "${real[campo]}" != "${v}"`);
+      for (const [campo, v] of Object.entries(fila)) if (!igual(real[campo], v)) errores.push(`${n}.${fila[LLAVE[n]]}.${campo}: "${mostrarDato(campo, real[campo])}" != "${mostrarDato(campo, v)}"`);
     }
   }
   for (const [n, campos] of Object.entries(ESQUEMA)) {
@@ -253,7 +254,11 @@ const estado = combinar(json('./catalogo.json'), json('./ajustes.json'), json('.
 let tablas;
 let conflictos = [];
 if (process.argv.includes('--verificar')) tablas = await leerTablas();
-else {
+else if (!cuenta) {
+  // Sin la cuenta real, una fila nueva o sin correo recibiría una dirección de ejemplo y los avisos no llegarían a nadie.
+  console.error('Falta CUENTA en infra/entorno.sh (ver infra/entorno.ejemplo.sh): no se escribió nada. Para solo revisar: node airtable/cargar.mjs --verificar');
+  process.exit(1);
+} else {
   tablas = await crearEsquema();
   conflictos = await sincronizar(tablas, estado);
 }
