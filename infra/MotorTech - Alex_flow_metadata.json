@@ -1,0 +1,1248 @@
+{
+  "cells": [
+    {
+      "init": true,
+      "id": "002a9ee5-2e93-43d9-a98c-e7501874d82f",
+      "cellId": "KmaPcjkUSmy0b0lKCq4h",
+      "attrs": {
+        "alternativeLabel": {
+          "text": "Inicio MotorTech"
+        },
+        "data": {
+          "passContextToFirstEvaluator": true,
+          "enableTemplatesUsage": false,
+          "platform": "whatsapp"
+        },
+        "label": {
+          "text": "Inicio\nMensaje entrante"
+        }
+      },
+      "wasOpened": false,
+      "z": 1,
+      "type": "app.Bot",
+      "version": "1",
+      "ports": {
+        "items": [
+          {
+            "group": "neutral",
+            "id": "a1f7aebf-53c9-416b-b05b-b53e327679fa"
+          },
+          {
+            "id": "1fdf52e2-b4ff-4f72-afe0-f1eb6a54658c",
+            "group": "out"
+          }
+        ]
+      },
+      "size": {
+        "width": 72,
+        "height": 72
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "version": "1",
+      "ports": {
+        "items": [
+          {
+            "id": "in",
+            "group": "in"
+          },
+          {
+            "id": "node-1798353250000-5",
+            "args": {
+              "x": -365,
+              "y": 180
+            },
+            "group": "out",
+            "attrs": {
+              "portBody": {
+                "stroke": "#D8E1EB",
+                "fill": "#F4F7FA",
+                "strokeWidth": 1,
+                "rx": 14,
+                "ry": 14
+              },
+              "centerHalfLinePort": {
+                "strokeWidth": 1.25,
+                "stroke": "#52525C"
+              },
+              "portLabel": {
+                "text": "Persona del equipo",
+                "fontWeight": 500,
+                "fill": "#52525C"
+              }
+            }
+          },
+          {
+            "args": {
+              "x": -95,
+              "y": 180
+            },
+            "group": "out",
+            "id": "node-1798353260000-6",
+            "attrs": {
+              "portLabel": {
+                "fill": "#52525C",
+                "fontWeight": 500,
+                "text": "Conversación terminada"
+              },
+              "portBody": {
+                "rx": 14,
+                "fill": "#F4F7FA",
+                "stroke": "#D8E1EB",
+                "ry": 14,
+                "strokeWidth": 1
+              },
+              "centerHalfLinePort": {
+                "stroke": "#52525C",
+                "strokeWidth": 1.25
+              }
+            }
+          },
+          {
+            "args": {
+              "x": 175,
+              "y": 180
+            },
+            "id": "no_answer",
+            "group": "out",
+            "attrs": {
+              "portBody": {
+                "rx": 14,
+                "ry": 14,
+                "fill": "#F4F7FA",
+                "strokeWidth": 1,
+                "stroke": "#D8E1EB"
+              },
+              "portLabel": {
+                "text": "Sin Respuesta",
+                "fontWeight": 500,
+                "fill": "#52525C"
+              },
+              "centerHalfLinePort": {
+                "strokeWidth": 1.25,
+                "stroke": "#52525C"
+              }
+            }
+          },
+          {
+            "args": {
+              "y": 180,
+              "x": 445
+            },
+            "id": "out_of_context",
+            "group": "out",
+            "attrs": {
+              "portLabel": {
+                "fontWeight": 500,
+                "fill": "#52525C",
+                "text": "Error de contexto"
+              },
+              "centerHalfLinePort": {
+                "stroke": "#52525C",
+                "strokeWidth": 1.25
+              },
+              "portBody": {
+                "rx": 14,
+                "ry": 14,
+                "fill": "#F4F7FA",
+                "stroke": "#D8E1EB",
+                "strokeWidth": 1
+              }
+            }
+          }
+        ]
+      },
+      "position": {
+        "x": 0,
+        "y": 240
+      },
+      "cellId": "yhNsp9gMHpjtIsLv7atx",
+      "type": "app.AgentNode",
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "wasOpened": false,
+      "z": 2,
+      "attrs": {
+        "data": {
+          "exitPorts": [
+            {
+              "id": "node-1798353250000-5",
+              "label": "Persona del equipo"
+            },
+            {
+              "id": "node-1798353260000-6",
+              "label": "Conversación terminada"
+            }
+          ],
+          "agent": {
+            "id": "xzLap9otYYB8uVXRDU0u",
+            "name": "MotorTech - Alex"
+          }
+        },
+        "label": {
+          "text": "MotorTech - Alex"
+        },
+        "alternativeLabel": {
+          "text": "MotorTech - Alex"
+        }
+      },
+      "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8"
+    },
+    {
+      "attrs": {
+        "alternativeLabel": {
+          "text": "Aviso de transferencia"
+        },
+        "selectedOption": {
+          "selected": {
+            "keyword": "interactive_text"
+          }
+        },
+        "label": {
+          "text": "Aviso de transferencia"
+        },
+        "description": {
+          "values": [],
+          "text": "Te paso con una persona del equipo. Puede leer esta conversación, así que no tienes que repetir nada.",
+          "replacedText": "Te paso con una persona del equipo. Puede leer esta conversación, así que no tienes que repetir nada."
+        },
+        "data": {
+          "info": {
+            "platform": "whatsapp",
+            "location": {
+              "name": "",
+              "latitude": null,
+              "address": "",
+              "longitude": null
+            },
+            "buttons": [],
+            "selectedField": null,
+            "type": "interactive_text",
+            "isAddressChecked": true,
+            "form": null,
+            "file": "",
+            "imgCheck": false,
+            "isGeolocationChecked": false,
+            "buttonsCheck": false,
+            "replacedText": "",
+            "buttonsChecked": false,
+            "text": "Te paso con una persona del equipo. Puede leer esta conversación, así que no tienes que repetir nada."
+          }
+        }
+      },
+      "size": {
+        "width": 400,
+        "height": 179.6666717529297
+      },
+      "version": "1",
+      "wasOpened": false,
+      "id": "086140ab-5149-4a05-a8ce-402a653699d6",
+      "type": "app.Message",
+      "cellId": "nBoDzqYuQKJM0iLNnPqq",
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "fa1cca93-daea-4627-8ea3-783a8d7b9540"
+          },
+          {
+            "args": {
+              "y": 179.6666717529297,
+              "x": 190
+            },
+            "id": "b4617df4-19fa-4cb1-a699-9682c9e3efc0",
+            "group": "out"
+          }
+        ]
+      },
+      "position": {
+        "x": -884,
+        "y": 540
+      },
+      "z": 3,
+      "messageChanged": false
+    },
+    {
+      "size": {
+        "height": 159.6666717529297,
+        "width": 400
+      },
+      "attrs": {
+        "description": {
+          "replacedText": "Gracias por escribir a MotorTech. Aquí estamos cuando lo necesites.",
+          "values": [],
+          "text": "Gracias por escribir a MotorTech. Aquí estamos cuando lo necesites."
+        },
+        "selectedOption": {
+          "selected": {
+            "keyword": "interactive_text"
+          }
+        },
+        "label": {
+          "text": "Aviso de cierre"
+        },
+        "alternativeLabel": {
+          "text": "Aviso de cierre"
+        },
+        "data": {
+          "info": {
+            "text": "Gracias por escribir a MotorTech. Aquí estamos cuando lo necesites.",
+            "buttonsChecked": false,
+            "imgCheck": false,
+            "isGeolocationChecked": false,
+            "file": "",
+            "replacedText": "",
+            "buttonsCheck": false,
+            "form": null,
+            "isAddressChecked": true,
+            "type": "interactive_text",
+            "selectedField": null,
+            "platform": "whatsapp",
+            "location": {
+              "name": "",
+              "address": "",
+              "longitude": null,
+              "latitude": null
+            },
+            "buttons": []
+          }
+        }
+      },
+      "type": "app.Message",
+      "z": 4,
+      "wasOpened": false,
+      "cellId": "BHYyH1nY4necEOFmt09M",
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "05f2d4a6-1b06-4ab4-a5de-3c40b80a609b"
+          },
+          {
+            "group": "out",
+            "args": {
+              "y": 159.6666717529297,
+              "x": 190
+            },
+            "id": "d0d6d918-a3b9-4bda-9503-75728f97a0a8"
+          }
+        ]
+      },
+      "position": {
+        "x": -404,
+        "y": 540
+      },
+      "id": "ccf01a69-cf2e-43f8-a3f5-34c1d43bf3b8",
+      "messageChanged": false,
+      "version": "1"
+    },
+    {
+      "size": {
+        "height": 159.6666717529297,
+        "width": 400
+      },
+      "attrs": {
+        "description": {
+          "replacedText": "Dejo tu conversación en pausa. Cuando quieras seguir, escríbeme por aquí.",
+          "values": [],
+          "text": "Dejo tu conversación en pausa. Cuando quieras seguir, escríbeme por aquí."
+        },
+        "selectedOption": {
+          "selected": {
+            "keyword": "interactive_text"
+          }
+        },
+        "label": {
+          "text": "Aviso de pausa"
+        },
+        "alternativeLabel": {
+          "text": "Aviso de pausa"
+        },
+        "data": {
+          "info": {
+            "text": "Dejo tu conversación en pausa. Cuando quieras seguir, escríbeme por aquí.",
+            "buttonsChecked": false,
+            "imgCheck": false,
+            "isGeolocationChecked": false,
+            "file": "",
+            "replacedText": "",
+            "buttonsCheck": false,
+            "form": null,
+            "isAddressChecked": true,
+            "type": "interactive_text",
+            "selectedField": null,
+            "platform": "whatsapp",
+            "location": {
+              "name": "",
+              "address": "",
+              "longitude": null,
+              "latitude": null
+            },
+            "buttons": []
+          }
+        }
+      },
+      "type": "app.Message",
+      "z": 5,
+      "wasOpened": false,
+      "cellId": "Z00VNqtVcoYa73MRER3D",
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "ce1622ab-d895-4265-8384-3415d0fe6b46"
+          },
+          {
+            "group": "out",
+            "args": {
+              "y": 159.6666717529297,
+              "x": 190
+            },
+            "id": "f33a0988-579c-4137-b4cb-81bcc1d5fd0c"
+          }
+        ]
+      },
+      "position": {
+        "x": 76,
+        "y": 540
+      },
+      "id": "162da09f-ffaa-41b8-b179-3ccbecde0669",
+      "messageChanged": false,
+      "version": "1"
+    },
+    {
+      "attrs": {
+        "alternativeLabel": {
+          "text": "Aviso de error"
+        },
+        "selectedOption": {
+          "selected": {
+            "keyword": "interactive_text"
+          }
+        },
+        "label": {
+          "text": "Aviso de error"
+        },
+        "description": {
+          "values": [],
+          "text": "Perdón, no pude seguir con tu consulta. Te paso con una persona del equipo.",
+          "replacedText": "Perdón, no pude seguir con tu consulta. Te paso con una persona del equipo."
+        },
+        "data": {
+          "info": {
+            "platform": "whatsapp",
+            "location": {
+              "name": "",
+              "latitude": null,
+              "address": "",
+              "longitude": null
+            },
+            "buttons": [],
+            "selectedField": null,
+            "type": "interactive_text",
+            "isAddressChecked": true,
+            "form": null,
+            "file": "",
+            "imgCheck": false,
+            "isGeolocationChecked": false,
+            "buttonsCheck": false,
+            "replacedText": "",
+            "buttonsChecked": false,
+            "text": "Perdón, no pude seguir con tu consulta. Te paso con una persona del equipo."
+          }
+        }
+      },
+      "size": {
+        "width": 400,
+        "height": 179.6666717529297
+      },
+      "version": "1",
+      "wasOpened": false,
+      "id": "f9ffe6d8-5460-41b7-b7e3-7a7bcffa376a",
+      "type": "app.Message",
+      "cellId": "eoL8zDnBC5WdX2ctvmqX",
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "e5808bb9-16c4-4dbf-8b20-efd818777888"
+          },
+          {
+            "args": {
+              "y": 179.6666717529297,
+              "x": 190
+            },
+            "id": "a2131ee8-c202-4590-8026-95a87e27afde",
+            "group": "out"
+          }
+        ]
+      },
+      "position": {
+        "x": 556,
+        "y": 540
+      },
+      "z": 6,
+      "messageChanged": false
+    },
+    {
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "attrs": {
+        "selected": {
+          "id": "h4JQex49HitpOl4u4EIC",
+          "typification": {
+            "description": "Derivado a asesor",
+            "group": "Seguimiento autogestión"
+          },
+          "isEnd": null
+        },
+        "label": {
+          "text": "Derivado a asesor"
+        },
+        "alternativeLabel": {
+          "text": "Derivado a asesor"
+        }
+      },
+      "wasOpened": true,
+      "position": {
+        "x": -720,
+        "y": 820
+      },
+      "type": "app.Typification",
+      "z": 6,
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "05c37774-1d1c-4c02-a6a8-303766995532"
+          },
+          {
+            "group": "out",
+            "id": "6991f1b0-0f00-4c73-8ea9-85cdcd8ebf06",
+            "attrs": {
+              "portRemoveButton": {
+                "refHeight": "260%",
+                "refX": "-230%",
+                "refWidth": "400%"
+              }
+            }
+          }
+        ]
+      },
+      "id": "43486e14-1ae3-467b-b1d0-dcb0273d9765",
+      "cellId": "kje6QMBPfTgWZQf7iJlj"
+    },
+    {
+      "version": "1",
+      "z": 7,
+      "id": "d46fbf9b-612e-4bbe-bff4-a1b36018ed36",
+      "attrs": {
+        "selected": {
+          "id": "cpaMmYANG4RgeibC1zz7",
+          "isEnd": true,
+          "typification": {
+            "group": "Fin autogestión",
+            "description": "Resuelto por Bot",
+            "name": "Solo consulta"
+          }
+        },
+        "label": {
+          "text": "Cerrar conversación"
+        },
+        "alternativeLabel": {
+          "text": "Cerrar conversación"
+        }
+      },
+      "wasOpened": true,
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "position": {
+        "x": -240,
+        "y": 820
+      },
+      "cellId": "2SrbLe0IjYwrzITuE0yO",
+      "type": "app.Typification",
+      "ports": {
+        "items": [
+          {
+            "id": "a6186d7c-178c-48b1-9a96-01721aeb2086",
+            "group": "in"
+          },
+          {
+            "group": "neutral",
+            "id": "230168a4-102b-45cb-868e-690681c68eaf"
+          }
+        ]
+      }
+    },
+    {
+      "ports": {
+        "items": [
+          {
+            "id": "3b76cb27-7a01-4726-afc8-c5f42f39a3aa",
+            "group": "in"
+          },
+          {
+            "id": "28f1ae4b-0897-4779-97bf-1cd1ca08b912",
+            "group": "neutral"
+          }
+        ]
+      },
+      "type": "app.Typification",
+      "cellId": "xhyJ5X7FQUVawLAze8qT",
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "position": {
+        "x": 240,
+        "y": 820
+      },
+      "version": "1",
+      "wasOpened": true,
+      "attrs": {
+        "alternativeLabel": {
+          "text": "Cerrar por inactividad"
+        },
+        "selected": {
+          "id": "7RjdSb0qOZIVdFOttMAV",
+          "typification": {
+            "name": "Sin respuesta",
+            "group": "Fin autogestión",
+            "description": "El cliente dejó de responder."
+          },
+          "isEnd": true
+        },
+        "label": {
+          "text": "Cerrar por inactividad"
+        }
+      },
+      "id": "701f698e-fc84-49be-9c19-e008dc732490",
+      "z": 8
+    },
+    {
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "attrs": {
+        "selected": {
+          "id": "h4JQex49HitpOl4u4EIC",
+          "typification": {
+            "description": "Derivado a asesor",
+            "group": "Seguimiento autogestión"
+          },
+          "isEnd": null
+        },
+        "label": {
+          "text": "Derivado por error"
+        },
+        "alternativeLabel": {
+          "text": "Derivado por error"
+        }
+      },
+      "wasOpened": true,
+      "position": {
+        "x": 720,
+        "y": 820
+      },
+      "type": "app.Typification",
+      "z": 9,
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "c073426b-62f5-474e-9d2d-8649ac5c8978"
+          },
+          {
+            "group": "out",
+            "id": "023bcf7f-0baa-4577-9171-fd1b9021f17d",
+            "attrs": {
+              "portRemoveButton": {
+                "refHeight": "260%",
+                "refX": "-230%",
+                "refWidth": "400%"
+              }
+            }
+          }
+        ]
+      },
+      "id": "e5c2b082-9c86-4a9b-b16f-c36d74cdd070",
+      "cellId": "xGBHlqj0njD19Zi4D6PE"
+    },
+    {
+      "cellId": "vvBiTH8LsZFyv7l4QY8j",
+      "wasOpened": true,
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "12eda39c-adff-41e0-8890-bd74e63562df"
+          }
+        ]
+      },
+      "version": "1",
+      "z": 9,
+      "type": "app.Asignation",
+      "position": {
+        "x": -720,
+        "y": 1000
+      },
+      "size": {
+        "width": 72,
+        "height": 72
+      },
+      "id": "333eee0f-8b49-4f38-9253-d11995025bdb",
+      "attrs": {
+        "group": {
+          "data": {
+            "enableEmojis": true,
+            "id": "CicFrWeoK8GQWJm5mLJl",
+            "default": false,
+            "channels": [],
+            "createdAt": {
+              "type": "firestore/timestamp/1.0",
+              "nanoseconds": 544000000,
+              "seconds": 1795195573
+            },
+            "pauseCannedResponseId": null,
+            "active": true,
+            "transferGroups": [],
+            "flokzuUrl": "",
+            "enableAttach": true,
+            "updatedAt": {
+              "seconds": 1795195573,
+              "nanoseconds": 544000000,
+              "type": "firestore/timestamp/1.0"
+            },
+            "schedule": {
+              "available": [],
+              "outputContexts": [],
+              "assign": false
+            },
+            "enableVoiceNote": true,
+            "companyId": "j5UMcVRZwBQ7lrSisxwS",
+            "displayName": "Atención",
+            "name": "atención"
+          }
+        },
+        "label": {
+          "text": "Asignar asesor"
+        },
+        "isAgentChecked": {
+          "checked": false
+        },
+        "data": {
+          "info": {
+            "platform": "whatsapp"
+          }
+        },
+        "alternativeLabel": {
+          "text": "Asignar asesor"
+        },
+        "agent": {
+          "data": null
+        },
+        "message": {
+          "hasMessage": false
+        },
+        "description": {
+          "textMessage": "Ingresar mensaje...",
+          "replacedText": "",
+          "values": [],
+          "text": "Atención"
+        }
+      }
+    },
+    {
+      "id": "b5f0951d-b4c6-4146-a0b9-00a142f3d9aa",
+      "z": 12,
+      "ports": {
+        "items": [
+          {
+            "group": "in",
+            "id": "3b0f9a99-ccaf-44ac-b22d-5cc0428bb529"
+          }
+        ]
+      },
+      "cellId": "8n6aUxqc6cHdxHMK8jLd",
+      "size": {
+        "height": 72,
+        "width": 72
+      },
+      "type": "app.Asignation",
+      "position": {
+        "x": 720,
+        "y": 1000
+      },
+      "version": "1",
+      "wasOpened": true,
+      "attrs": {
+        "group": {
+          "data": {
+            "displayName": "Atención",
+            "id": "CicFrWeoK8GQWJm5mLJl",
+            "name": "atención",
+            "active": true,
+            "schedule": {
+              "outputContexts": [],
+              "assign": false,
+              "available": []
+            },
+            "enableEmojis": true,
+            "enableVoiceNote": true,
+            "createdAt": {
+              "type": "firestore/timestamp/1.0",
+              "seconds": 1795195573,
+              "nanoseconds": 544000000
+            },
+            "default": false,
+            "updatedAt": {
+              "type": "firestore/timestamp/1.0",
+              "nanoseconds": 544000000,
+              "seconds": 1795195573
+            },
+            "transferGroups": [],
+            "channels": [],
+            "flokzuUrl": "",
+            "pauseCannedResponseId": null,
+            "enableAttach": true,
+            "companyId": "j5UMcVRZwBQ7lrSisxwS"
+          }
+        },
+        "isAgentChecked": {
+          "checked": false
+        },
+        "label": {
+          "text": "Asignar contingencia"
+        },
+        "alternativeLabel": {
+          "text": "Asignar contingencia"
+        },
+        "message": {
+          "hasMessage": false
+        },
+        "data": {
+          "info": {
+            "platform": "whatsapp"
+          }
+        },
+        "agent": {
+          "data": null
+        },
+        "description": {
+          "replacedText": "",
+          "textMessage": "Ingresar mensaje...",
+          "text": "Atención",
+          "values": []
+        }
+      }
+    },
+    {
+      "attrs": {},
+      "id": "61cc7322-edb4-455d-8f5a-6cb70ab35ce1",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8",
+        "port": "in",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "002a9ee5-2e93-43d9-a98c-e7501874d82f",
+        "port": "1fdf52e2-b4ff-4f72-afe0-f1eb6a54658c",
+        "magnet": "portButton"
+      },
+      "cellId": "B0Mg71w0ItvxbwoYQIZk"
+    },
+    {
+      "attrs": {},
+      "id": "fce0904d-065f-4066-b3f3-fbabda6d5da5",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "086140ab-5149-4a05-a8ce-402a653699d6",
+        "port": "fa1cca93-daea-4627-8ea3-783a8d7b9540",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8",
+        "port": "node-1798353250000-5",
+        "magnet": "portButton"
+      },
+      "cellId": "2LiV64qPfkc5IS1lW8p1"
+    },
+    {
+      "attrs": {},
+      "id": "c3ca705a-1887-4862-9ad2-feeb7835f75d",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "ccf01a69-cf2e-43f8-a3f5-34c1d43bf3b8",
+        "port": "05f2d4a6-1b06-4ab4-a5de-3c40b80a609b",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8",
+        "port": "node-1798353260000-6",
+        "magnet": "portButton"
+      },
+      "cellId": "7YsYrqDVcdAwa9OL4AMu"
+    },
+    {
+      "attrs": {},
+      "id": "0134a0b8-8832-4be3-bab2-efc75b1bd4d3",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "162da09f-ffaa-41b8-b179-3ccbecde0669",
+        "port": "ce1622ab-d895-4265-8384-3415d0fe6b46",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8",
+        "port": "no_answer",
+        "magnet": "portButton"
+      },
+      "cellId": "AL9u7bGP7OorlXUBCzSt"
+    },
+    {
+      "attrs": {},
+      "id": "af7398d8-bf51-436a-a0c3-694603e14d6d",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "f9ffe6d8-5460-41b7-b7e3-7a7bcffa376a",
+        "port": "e5808bb9-16c4-4dbf-8b20-efd818777888",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "b3623a59-9f44-4dd4-9b9c-e7ff4680bea8",
+        "port": "out_of_context",
+        "magnet": "portButton"
+      },
+      "cellId": "k7pmw4YNs1dWFEyFQu0Z"
+    },
+    {
+      "attrs": {},
+      "id": "c9259da5-56ec-4fe9-a9d0-a2f08753868f",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "43486e14-1ae3-467b-b1d0-dcb0273d9765",
+        "port": "05c37774-1d1c-4c02-a6a8-303766995532",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "086140ab-5149-4a05-a8ce-402a653699d6",
+        "port": "b4617df4-19fa-4cb1-a699-9682c9e3efc0",
+        "magnet": "portButton"
+      },
+      "cellId": "dulO0TgZhFEtiv2isuee"
+    },
+    {
+      "attrs": {},
+      "id": "6e3d02dc-14ee-4e2b-94f0-11c1b6d6695d",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "d46fbf9b-612e-4bbe-bff4-a1b36018ed36",
+        "port": "a6186d7c-178c-48b1-9a96-01721aeb2086",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "ccf01a69-cf2e-43f8-a3f5-34c1d43bf3b8",
+        "port": "d0d6d918-a3b9-4bda-9503-75728f97a0a8",
+        "magnet": "portButton"
+      },
+      "cellId": "nvb4uRutCk5fw784KBWi"
+    },
+    {
+      "attrs": {},
+      "id": "f915d189-9084-4874-842a-3e16c8a1171e",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "701f698e-fc84-49be-9c19-e008dc732490",
+        "port": "3b76cb27-7a01-4726-afc8-c5f42f39a3aa",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "162da09f-ffaa-41b8-b179-3ccbecde0669",
+        "port": "f33a0988-579c-4137-b4cb-81bcc1d5fd0c",
+        "magnet": "portButton"
+      },
+      "cellId": "u0MBw5gYJ7hsLS4DUOor"
+    },
+    {
+      "attrs": {},
+      "id": "df3adb10-b551-4675-87a1-be6875721240",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "e5c2b082-9c86-4a9b-b16f-c36d74cdd070",
+        "port": "c073426b-62f5-474e-9d2d-8649ac5c8978",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "f9ffe6d8-5460-41b7-b7e3-7a7bcffa376a",
+        "port": "a2131ee8-c202-4590-8026-95a87e27afde",
+        "magnet": "portButton"
+      },
+      "cellId": "3RxF2S199MLZmr6RoOML"
+    },
+    {
+      "attrs": {},
+      "id": "affe4561-5d08-4742-ae8c-d31d448c0b4e",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "333eee0f-8b49-4f38-9253-d11995025bdb",
+        "port": "12eda39c-adff-41e0-8890-bd74e63562df",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "43486e14-1ae3-467b-b1d0-dcb0273d9765",
+        "port": "6991f1b0-0f00-4c73-8ea9-85cdcd8ebf06",
+        "magnet": "portButton"
+      },
+      "cellId": "Iae7W3EaBOkYO2fCatZ9"
+    },
+    {
+      "attrs": {},
+      "id": "af01c74f-ac90-4dbc-a3cc-1ae2d029cfab",
+      "labels": [
+        {
+          "position": {
+            "distance": 0.25
+          },
+          "attrs": {
+            "labelText": {
+              "text": ""
+            },
+            "jump": {
+              "data": {
+                "buttonChecked": false,
+                "repetitions": 0
+              }
+            }
+          }
+        }
+      ],
+      "type": "app.Link",
+      "version": "1",
+      "z": -1,
+      "target": {
+        "id": "b5f0951d-b4c6-4146-a0b9-00a142f3d9aa",
+        "port": "3b0f9a99-ccaf-44ac-b22d-5cc0428bb529",
+        "magnet": "portBody"
+      },
+      "source": {
+        "id": "e5c2b082-9c86-4a9b-b16f-c36d74cdd070",
+        "port": "023bcf7f-0baa-4577-9171-fd1b9021f17d",
+        "magnet": "portButton"
+      },
+      "cellId": "e5aVy1oqNIE0iTtitloO"
+    }
+  ]
+}
