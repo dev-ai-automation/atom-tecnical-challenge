@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1460" viewBox="0 0 1600 1460" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" fill="#1B2430" role="img" aria-labelledby="title desc" xml:lang="es-MX">
+  <title id="title">Arquitectura de la solución</title>
+  <desc id="desc">Cada mensaje consulta Firestore. El cliente conversa por WhatsApp o simulador con Alex, el flujo de Atom y Cortex con agentes de Recepción, Ventas y Taller. Atom usa HTTPS con llave para llamar a motor-marca en Cloud Run. Este servicio Node.js sin dependencias recibe las rutas POST /v1/priorizar, POST /v1/oportunidad y POST /v1/taller. El núcleo contiene las reglas puras de priorización, ventas, taller y contacto. Tres adaptadores conectan el núcleo con Firestore, Gmail y Google Calendar. Firestore guarda la memoria de la conversación, casos, oportunidades, turnos y una copia del catálogo. Gmail avisa al asesor. Calendar tiene calendarios de taller y pruebas de manejo. Al iniciar cada proceso, Secret Manager entrega la llave del motor al servicio y el token de Airtable a la tarea. Cada 30 minutos Cloud Scheduler inicia motor-alertas, un Cloud Run Job con la misma imagen. Lee pendientes, reintenta avisos y citas fallidos y copia al CRM solo los cambios. Una vez al día publica en Firestore el catálogo de Airtable. Airtable contiene el CRM y el catálogo en 17 tablas. Nunca se consulta por mensaje porque el plan gratuito permite 1,000 llamadas al mes.</desc>
+  <defs>
+    <marker id="end" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="12" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#5B6673"/>
+    </marker>
+    <marker id="start" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="0" refY="6" orient="auto">
+      <path d="M12 0 L0 6 L12 12 Z" fill="#5B6673"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1460" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Arquitectura de la solución</text>
+  <g text-anchor="middle" font-size="18" font-weight="700">
+    <rect x="1032" y="48" width="248" height="40" fill="#EAF1FB" stroke="#1F5FBF" rx="8"/>
+    <text x="1156" y="74" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1304" y="48" width="248" height="40" fill="#FDF3DC" stroke="#D9A441" rx="8"/>
+    <text x="1428" y="74" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <rect x="48" y="112" width="1504" height="76" rx="12" fill="#E8F5EE"/>
+  <text x="80" y="158" font-size="23" font-weight="700" fill="#1E7F4F">Cada mensaje consulta Firestore, nunca Airtable.</text>
+  <text x="1520" y="157" text-anchor="end">El plan gratuito de Airtable permite 1,000 llamadas al mes.</text>
+
+  <g text-anchor="middle">
+    <rect x="48" y="220" width="704" height="96" rx="12" fill="#F5F7FA" stroke="#C9D1DB" stroke-width="2"/>
+    <text x="400" y="260" font-size="23" font-weight="700">Cliente</text>
+    <text x="400" y="292">WhatsApp o simulador</text>
+    <rect x="848" y="220" width="704" height="96" rx="12" fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2"/>
+    <text x="1200" y="260" font-size="23" font-weight="700" fill="#1F5FBF">Reto · Atom con Flujo y Cortex “Alex”</text>
+    <text x="1200" y="292">Agentes de Recepción, Ventas y Taller</text>
+  </g>
+
+  <rect class="panel" x="48" y="380" width="1136" height="400" rx="16" fill="#F5F7FA"/>
+  <text x="80" y="452" font-size="23" font-weight="700">Cloud Run · motor-marca</text>
+  <text x="80" y="492">Servicio Node.js</text>
+  <text x="80" y="522">sin dependencias</text>
+  <text x="80" y="564" fill="#5B6673">Arquitectura hexagonal</text>
+  <g text-anchor="middle">
+    <rect x="816" y="412" width="336" height="184" rx="12" fill="#FFFFFF" stroke="#C9D1DB" stroke-width="2"/>
+    <text x="984" y="452" font-size="22" font-weight="700">Adaptador HTTPS</text>
+    <text x="984" y="492">POST /v1/priorizar</text>
+    <text x="984" y="528">POST /v1/oportunidad</text>
+    <text x="984" y="564">POST /v1/taller</text>
+    <rect x="448" y="412" width="336" height="184" rx="12" fill="#FFFFFF" stroke="#1B2430" stroke-width="3"/>
+    <g fill="#1B2430">
+      <text x="616" y="472" font-size="22" font-weight="700">Núcleo de reglas puras</text>
+      <text x="616" y="516">Priorización y ventas</text>
+      <text x="616" y="552">Taller y contacto</text>
+    </g>
+    <g fill="#FFFFFF" stroke="#C9D1DB" stroke-width="2">
+      <rect x="80" y="660" width="336" height="88" rx="12"/>
+      <rect x="448" y="660" width="336" height="88" rx="12"/>
+      <rect x="816" y="660" width="336" height="88" rx="12"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="248" y="712">Adaptador de datos</text>
+      <text x="616" y="712">Adaptador de correo</text>
+      <text x="984" y="712">Adaptador de agenda</text>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <rect x="80" y="816" width="336" height="152" rx="12" fill="#E8F5EE" stroke="#1E7F4F" stroke-width="2"/>
+    <text x="248" y="854" fill="#1E7F4F" font-size="23" font-weight="700">Firestore</text>
+    <text x="248" y="888">Memoria de la conversación</text>
+    <text x="248" y="918" font-size="18">Casos, oportunidades y turnos</text>
+    <text x="248" y="948" fill="#1E7F4F" font-weight="700">Copia del catálogo</text>
+    <rect x="448" y="816" width="336" height="152" rx="12" fill="#FDF3DC" stroke="#D9A441" stroke-width="2"/>
+    <text x="616" y="854" fill="#8A5A00" font-size="23" font-weight="700">Bonus · Gmail</text>
+    <text x="616" y="904">Correo automático</text>
+    <text x="616" y="934">al asesor</text>
+    <rect class="panel" x="816" y="816" width="336" height="152" rx="12" fill="#FFFFFF" stroke="#C9D1DB" stroke-width="2"/>
+    <text x="984" y="854" font-size="23" font-weight="700">Google Calendar</text>
+    <text x="984" y="882">2 calendarios</text>
+    <rect x="828" y="892" width="312" height="30" rx="6" fill="#EAF1FB"/>
+    <text x="984" y="913" fill="#1F5FBF" font-size="18" font-weight="700">Reto · Citas de taller</text>
+    <rect x="828" y="928" width="312" height="30" rx="6" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="984" y="949" fill="#8A5A00" font-size="18" font-weight="700">Bonus · Pruebas de manejo</text>
+    <rect x="1216" y="520" width="336" height="308" rx="12" fill="#F5F7FA" stroke="#C9D1DB" stroke-width="2"/>
+    <text x="1384" y="570" font-size="23" font-weight="700">Secret Manager</text>
+    <text x="1384" y="608" fill="#5B6673">Al iniciar cada proceso</text>
+    <text x="1384" y="665" font-weight="700">Llave del motor</text>
+    <text x="1384" y="697">para motor-marca</text>
+    <text x="1384" y="754" font-weight="700">Token de Airtable</text>
+    <text x="1384" y="786">para motor-alertas</text>
+  </g>
+
+  <g text-anchor="middle">
+    <rect x="48" y="1036" width="1504" height="204" rx="16" fill="#FDF3DC" stroke="#D9A441" stroke-width="2"/>
+    <text x="800" y="1078" font-size="23" font-weight="700" fill="#8A5A00">Bonus · motor-alertas</text>
+    <text x="800" y="1110">Cloud Run Job con la misma imagen que motor-marca</text>
+    <g font-size="21" font-weight="700" fill="#8A5A00">
+      <text x="304" y="1160">Publicación diaria</text>
+      <text x="800" y="1160">Reintentos</text>
+      <text x="1296" y="1160">Copia al CRM</text>
+    </g>
+    <text x="304" y="1192">Publica en Firestore el catálogo</text>
+    <text x="304" y="1220">de Airtable una vez al día.</text>
+    <text x="800" y="1192">Lee los pendientes y reintenta</text>
+    <text x="800" y="1220">solo avisos y citas que fallaron.</text>
+    <text x="1296" y="1192">Actualiza Airtable solo</text>
+    <text x="1296" y="1220">si algo cambió.</text>
+    <rect x="48" y="1308" width="704" height="104" rx="12" fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2"/>
+    <text x="400" y="1350" font-size="23" font-weight="700" fill="#1F5FBF">Reto · Airtable</text>
+    <text x="400" y="1386">CRM y catálogo en 17 tablas</text>
+    <rect x="848" y="1308" width="704" height="104" rx="12" fill="#FDF3DC" stroke="#D9A441" stroke-width="2"/>
+    <text x="1200" y="1350" font-size="23" font-weight="700" fill="#8A5A00">Bonus · Cloud Scheduler</text>
+    <text x="1200" y="1386">Inicia motor-alertas cada 30 minutos</text>
+  </g>
+
+  <g fill="none" stroke="#5B6673" stroke-width="3" stroke-linejoin="round" marker-end="url(#end)">
+    <path d="M752 268 H848" marker-start="url(#start)"/>
+    <path d="M984 316 V412"/>
+    <path d="M816 504 H784"/>
+    <path d="M504 596 V628 H248 V660"/>
+    <path d="M616 596 V660"/>
+    <path d="M728 596 V628 H984 V660"/>
+    <path d="M248 748 V816" marker-start="url(#start)"/>
+    <path d="M616 748 V816"/>
+    <path d="M984 748 V816"/>
+    <path d="M1216 674 H1184"/>
+    <path d="M248 1036 V968" marker-start="url(#start)"/>
+    <path d="M616 1036 V968"/>
+    <path d="M984 1036 V968"/>
+    <path d="M1384 828 V1036"/>
+    <path d="M400 1240 V1308" marker-start="url(#start)"/>
+    <path d="M1200 1308 V1240"/>
+  </g>
+  <text x="964" y="354" text-anchor="end" font-size="19" fill="#5B6673" font-weight="700">HTTPS con llave</text>
+</svg>

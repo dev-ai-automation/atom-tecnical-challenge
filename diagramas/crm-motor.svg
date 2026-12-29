@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1352" viewBox="0 0 1600 1352" role="img" aria-labelledby="title desc" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" fill="#1B2430">
+  <title id="title">Catálogo y motor: qué se recomendó y por qué</title>
+  <desc id="desc">Las ocho tablas son adicionales. Decisiones conserva por conversación el perfil, el margen, las razones, el resultado y los pesos usados. Si la conversación termina en una pregunta, puede quedar sin ganadora. La marca, la versión, la ficha y la estrategia son opcionales. Una estrategia puede aplicarse a una marca o a todas. Cada versión pertenece a una marca y apunta a su ficha actual. Una ficha puede reemplazar a otra. Cada ajuste documenta los valores anterior y nuevo, la hipótesis, la evidencia y el resultado. Sus vínculos con la ficha y la versión son opcionales. Señales no tiene enlaces.</desc>
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0 0 L12 7 L0 14 Z" fill="#5B6673"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1352" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Catálogo y motor: qué se recomendó y por qué</text>
+  <rect x="1200" y="48" width="352" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+  <text x="1376" y="74" font-size="18" text-anchor="middle" font-weight="700" fill="#8A5A00">Bonus · Adicional</text>
+  <text x="48" y="128" fill="#5B6673">PK = clave primaria · FK = vínculo · 1 = uno · 0..1 = opcional · N = muchos</text>
+  <text x="1552" y="128" text-anchor="end" fill="#5B6673">Una pregunta final puede dejar la decisión sin ganadora.</text>
+  <g stroke="#D9A441" stroke-width="2" fill="#FDF3DC">
+    <rect x="48" y="176" width="360" height="244" rx="12"/>
+    <rect x="620" y="176" width="360" height="244" rx="12"/>
+    <rect x="1192" y="176" width="360" height="244" rx="12"/>
+    <rect x="48" y="580" width="360" height="282" rx="12"/>
+    <rect x="620" y="580" width="360" height="282" rx="12" stroke="#8A5A00" stroke-width="4"/>
+    <rect x="1192" y="580" width="360" height="282" rx="12"/>
+    <rect x="620" y="1022" width="360" height="282" rx="12"/>
+    <rect x="1192" y="1022" width="360" height="282" rx="12"/>
+  </g>
+  <g font-size="23" font-weight="700" fill="#8A5A00">
+    <text x="76" y="220">Estrategias GTM</text><text x="648" y="220">Marcas</text><text x="1220" y="220">Señales</text>
+    <text x="76" y="624">Pesos</text><text x="648" y="624">Decisiones</text><text x="1220" y="624">Versiones</text>
+    <text x="648" y="1066">Fichas</text><text x="1220" y="1066">Ajustes</text>
+  </g>
+  <g font-weight="700">
+    <text x="76" y="263">PK   estrategia</text><text x="648" y="263">PK   marca</text><text x="1220" y="263">PK   senal</text>
+    <text x="76" y="667">PK   version</text><text x="648" y="667">PK   conversacion_id</text><text x="1220" y="667">PK   clave</text>
+    <text x="648" y="1109">PK   ficha_id</text><text x="1220" y="1109">PK   ajuste_id</text>
+  </g>
+  <text x="76" y="296">prioridad</text><text x="76" y="326">desde, hasta</text><text x="76" y="356">alcance</text>
+  <text x="1220" y="296">dimension</text><text x="1220" y="326">confianza</text><text x="1220" y="356">activa</text>
+  <text x="76" y="700">umbral_empate</text><text x="76" y="730">estado</text>
+  <text x="648" y="700">perfil, margen</text><text x="648" y="730">razones, resultado</text>
+  <text x="1220" y="700">modelo</text><text x="1220" y="730">precio_lista</text><text x="1220" y="760">precio_por_confirmar</text>
+  <text x="648" y="1142">sha256</text><text x="648" y="1172">anio_modelo</text>
+  <text x="648" y="1202">origen_anio</text><text x="648" y="1232">estado</text>
+  <text x="1220" y="1142">campo</text><text x="1220" y="1172">valor_anterior, valor_nuevo</text>
+  <text x="1220" y="1202">hipotesis, evidencia</text><text x="1220" y="1232">resultado</text>
+  <g font-size="18" fill="#5B6673">
+    <text x="76" y="395">FK   marca</text><text x="1220" y="395">Sin enlaces</text>
+    <text x="648" y="763">FK   marca_ganadora</text>
+    <text x="688" y="788">version_recomendada</text>
+    <text x="688" y="813">ficha_usada, pesos_usados</text>
+    <text x="688" y="838">estrategia</text>
+    <text x="1220" y="838">FK   marca, ficha_actual</text>
+    <text x="648" y="1280">FK   reemplaza_a</text><text x="1220" y="1280">FK   ficha, version</text>
+  </g>
+  <g fill="none" stroke="#5B6673" stroke-width="2.5" marker-end="url(#tip)">
+    <path data-field="Estrategias.marca" d="M408 298 H620"/>
+    <path data-field="Decisiones.estrategia" d="M690 580 V500 H328 V420"/>
+    <path data-field="Decisiones.marca_ganadora" d="M800 580 V420"/>
+    <path data-field="Versiones.marca" d="M1280 580 V500 H948 V420"/>
+    <path data-field="Decisiones.pesos_usados" d="M620 721 H408"/>
+    <path data-field="Decisiones.version_recomendada" d="M980 721 H1192"/>
+    <path data-field="Decisiones.ficha_usada" d="M710 862 V1022"/>
+    <path data-field="Versiones.ficha_actual" d="M1280 862 V942 H890 V1022"/>
+    <path data-field="Ajustes.version" d="M1456 1022 V862"/>
+    <path data-field="Ajustes.ficha" d="M1192 1163 H980"/>
+    <path data-field="Fichas.reemplaza_a" d="M620 1096 H228 V1230 H620"/>
+  </g>
+  <g font-size="19" fill="#5B6673">
+    <g text-anchor="middle">
+      <text x="514" y="330">se aplica a</text><text x="509" y="485">sigue</text>
+      <text x="1114" y="485">pertenece a</text>
+      <text x="514" y="753">usa</text><text x="1086" y="753">recomienda</text>
+      <text x="1085" y="927">tiene vigente</text><text x="1086" y="1195">documenta</text>
+      <text x="424" y="1170">reemplaza a</text>
+    </g>
+    <text x="816" y="506">elige</text><text x="726" y="948">consulta</text>
+    <text x="1472" y="948">ajusta</text>
+  </g>
+  <g font-size="18" font-weight="700">
+    <text x="422" y="284">N</text><text x="568" y="284">0..1</text>
+    <text x="344" y="449">0..1</text><text x="706" y="563">N</text>
+    <text x="816" y="449">0..1</text><text x="816" y="563">N</text>
+    <text x="964" y="449">1</text><text x="1296" y="563">N</text>
+    <text x="422" y="707">1</text><text x="592" y="707">N</text>
+    <text x="994" y="707">N</text><text x="1140" y="707">0..1</text>
+    <text x="726" y="891">N</text><text x="726" y="1005">0..1</text>
+    <text x="1296" y="891">N</text><text x="906" y="1005">1</text>
+    <text x="1472" y="891">0..1</text><text x="1472" y="1005">N</text>
+    <text x="994" y="1149">0..1</text><text x="1164" y="1149">N</text>
+    <text x="592" y="1082">N</text><text x="568" y="1216">0..1</text>
+  </g>
+</svg>

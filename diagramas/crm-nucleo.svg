@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1450" viewBox="0 0 1600 1450" role="img" aria-labelledby="title desc" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" fill="#1B2430">
+  <title id="title">CRM: contactos, oportunidades y taller</title>
+  <desc id="desc">Nueve tablas y catorce relaciones. El reto pide Contactos y Oportunidades de venta o Citas. Las otras seis tablas son adicionales. Cada contacto puede corresponder a un cliente. Cada oportunidad vincula un contacto y una marca. La versión y el especialista son opcionales. Los asesores atienden varias marcas y cada marca admite varios asesores. Cada versión pertenece a una marca. Cada vehículo corresponde a un cliente y a una versión. El cliente reporta un caso de taller sobre un vehículo. El caso puede quedar sin asesor. Cada cita corresponde a un vehículo y puede atender un caso. Salvo las excepciones indicadas, varias filas de origen apuntan a una fila de destino. Las tablas muestran su clave primaria, campos y vínculos.</desc>
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0 0 L12 7 L0 14 Z" fill="#5B6673"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1450" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">CRM: contactos, oportunidades y taller</text>
+  <g font-weight="700" font-size="18" text-anchor="middle">
+    <rect x="1072" y="48" width="224" height="40" rx="8" fill="#EAF1FB" stroke="#1F5FBF"/>
+    <text x="1184" y="74" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1312" y="48" width="240" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="1432" y="74" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <g fill="#5B6673">
+    <text x="48" y="128">PK = clave primaria · FK = vínculo · 1 = uno · 0..1 = opcional · N = muchos</text>
+    <text x="1552" y="128" text-anchor="end">El mínimo es Contactos y Oportunidades o Citas.</text>
+  </g>
+
+  <g stroke-width="2">
+    <g fill="#EAF1FB" stroke="#1F5FBF">
+      <rect x="48" y="180" width="332" height="248" rx="12"/>
+      <rect x="48" y="596" width="332" height="310" rx="12"/>
+      <rect x="1040" y="1074" width="332" height="248" rx="12"/>
+    </g>
+    <g fill="#FDF3DC" stroke="#D9A441">
+      <rect x="544" y="180" width="332" height="248" rx="12"/>
+      <rect x="1040" y="180" width="332" height="248" rx="12"/>
+      <rect x="544" y="596" width="332" height="310" rx="12"/>
+      <rect x="1040" y="596" width="332" height="310" rx="12"/>
+      <rect x="48" y="1074" width="332" height="248" rx="12"/>
+      <rect x="544" y="1074" width="332" height="248" rx="12"/>
+    </g>
+  </g>
+  <g font-size="18" font-weight="700" fill="#8A5A00">
+    <text x="72" y="211" fill="#1F5FBF">Reto</text><text x="568" y="211">Bonus</text><text x="1064" y="211">Bonus</text>
+    <text x="72" y="627" fill="#1F5FBF">Reto</text><text x="568" y="627">Bonus</text><text x="1064" y="627">Bonus</text>
+    <text x="72" y="1105">Bonus</text><text x="568" y="1105">Bonus</text><text x="1064" y="1105" fill="#1F5FBF">Reto</text>
+  </g>
+  <g font-size="22" font-weight="700">
+    <text x="72" y="243">Contactos</text><text x="568" y="243">Clientes</text><text x="1064" y="243">Casos de taller</text>
+    <text x="72" y="659">Oportunidades de venta</text><text x="568" y="659">Versiones</text><text x="1064" y="659">Vehículos de clientes</text>
+    <text x="72" y="1137">Asesores</text><text x="568" y="1137">Marcas</text><text x="1064" y="1137">Citas</text>
+  </g>
+  <g font-weight="700">
+    <text x="72" y="281">PK   telefono</text><text x="568" y="281">PK   rfc</text><text x="1064" y="281">PK   caso_id</text>
+    <text x="72" y="697">PK   folio</text><text x="568" y="697">PK   clave</text><text x="1064" y="697">PK   vehiculo_id</text>
+    <text x="72" y="1175">PK   asesor_id</text><text x="568" y="1175">PK   marca</text><text x="1064" y="1175">PK   cita_id</text>
+  </g>
+  <text x="72" y="312">nombre, correo</text>
+  <text x="72" y="341">primer_contacto</text>
+  <text x="72" y="370">ultimo_contacto</text>
+  <text x="568" y="312">tipo, nombre</text>
+  <text x="568" y="341">icp</text>
+  <text x="568" y="370">aviso_privacidad</text>
+  <text x="1064" y="312">razon, situacion</text>
+  <text x="1064" y="341">fecha_hora_deseada</text>
+  <text x="1064" y="370">garantia, estado</text>
+  <text x="72" y="728">modelo, perfil, estado</text>
+  <text x="72" y="756">presupuesto, tiempo_compra</text>
+  <text x="72" y="784">prueba_fecha_hora</text>
+  <text x="72" y="812">prueba_estado</text>
+  <text x="72" y="840">prueba_evento_id</text>
+  <text x="568" y="728">modelo</text><text x="568" y="756">precio_lista</text>
+  <text x="568" y="784">precio_descuento</text><text x="568" y="812">transmision</text>
+  <text x="1064" y="728">placa</text><text x="1064" y="756">fecha_entrega</text><text x="1064" y="784">km_reportado</text>
+  <text x="72" y="1206">nombre, correo</text>
+  <text x="72" y="1235">area, orden</text><text x="72" y="1264">activo</text>
+  <text x="568" y="1206">playbook</text><text x="568" y="1235">activa</text>
+  <text x="1064" y="1206">razon, fecha_hora</text>
+  <text x="1064" y="1235">estado</text><text x="1064" y="1264">evento_calendar_id</text>
+  <g font-size="18" fill="#5B6673">
+    <text x="72" y="407">FK   cliente</text><text x="1064" y="407">FK cliente, vehiculo, asesor</text>
+    <text x="72" y="870">FK   contacto, marca,</text><text x="112" y="893">version, especialista</text>
+    <text x="568" y="884">FK   marca</text><text x="1064" y="884">FK   cliente, version</text>
+    <text x="72" y="1301">FK   marcas</text><text x="1064" y="1301">FK   vehiculo, caso</text>
+  </g>
+
+  <g fill="none" stroke="#5B6673" stroke-width="2.5" marker-end="url(#tip)">
+    <path data-field="Contactos.cliente" d="M380 304 H544"/>
+    <path data-field="Casos.cliente" d="M1040 304 H876"/>
+    <path data-field="Oportunidades.contacto" d="M214 596 V428"/>
+    <path data-field="Vehículos.cliente" d="M1112 596 V512 H804 V428"/>
+    <path data-field="Casos.vehiculo" d="M1270 428 V596"/>
+    <path data-field="Oportunidades.version" d="M380 751 H544"/>
+    <path data-field="Vehículos.version" d="M1040 751 H876"/>
+    <path data-field="Oportunidades.especialista" d="M148 906 V1074"/>
+    <path data-field="Oportunidades.marca" d="M308 906 V990 H616 V1074"/>
+    <path data-field="Versiones.marca" d="M776 906 V1074"/>
+    <path data-field="Citas.vehiculo" d="M1206 1074 V906"/>
+    <path data-field="Asesores.marcas" d="M380 1198 H544"/>
+    <path data-field="Citas.caso" d="M1372 1198 H1496 V368 H1372"/>
+    <path data-field="Casos.asesor" d="M1372 240 H1552 V1402 H214 V1322"/>
+  </g>
+  <g font-size="19" fill="#5B6673">
+    <g text-anchor="middle">
+      <text x="462" y="335">corresponde a</text><text x="958" y="335">lo reporta</text>
+      <text x="958" y="498">pertenece a</text>
+      <text x="462" y="782">cotiza</text><text x="958" y="782" font-size="18">es de la versión</text>
+      <text x="462" y="976">es de la marca</text><text x="462" y="1229">atienden</text>
+      <text x="800" y="1386">se asigna al asesor</text>
+    </g>
+    <text x="230" y="518">es de</text><text x="1286" y="518">es sobre</text>
+    <text x="164" y="996">asigna</text><text x="792" y="996">pertenece a</text>
+    <text x="1222" y="996">reserva para</text><text x="1398" y="757">atiende</text>
+  </g>
+  <g font-size="18" font-weight="700">
+    <text x="394" y="290">N</text><text x="492" y="290">0..1</text>
+    <text x="890" y="290">1</text><text x="1012" y="290">N</text>
+    <text x="230" y="457">1</text><text x="230" y="579">N</text>
+    <text x="820" y="457">1</text><text x="1128" y="579">N</text>
+    <text x="1286" y="457">N</text><text x="1286" y="579">1</text>
+    <text x="394" y="737">N</text><text x="492" y="737">0..1</text>
+    <text x="890" y="737">1</text><text x="1012" y="737">N</text>
+    <text x="164" y="935">N</text><text x="164" y="1057">0..1</text>
+    <text x="324" y="935">N</text><text x="632" y="1057">1</text>
+    <text x="792" y="935">N</text><text x="792" y="1057">1</text>
+    <text x="1222" y="935">1</text><text x="1222" y="1057">N</text>
+    <text x="394" y="1184">N</text><text x="516" y="1184">N</text>
+    <text x="1386" y="1184">N</text><text x="1386" y="354">0..1</text>
+    <text x="1386" y="226">N</text><text x="230" y="1351">0..1</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="978" viewBox="0 0 1600 978" role="img" aria-labelledby="title desc" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20" fill="#1B2430">
+  <title id="title">Postventa: garantía y seguimiento</title>
+  <desc id="desc">Planes de servicio y Seguimientos son tablas adicionales. Las cajas compactas remiten a otros diagramas. Cada plan pertenece a una marca y detalla meses y kilómetros de garantía, kilometraje del primer servicio, regla y estado. Cada vehículo se vincula con un plan. Cada seguimiento se refiere a un vehículo y registra canal, plantilla, motivo, estado, respuesta y kilometraje. La estrategia GTM es opcional. Una cita puede vincularse con un seguimiento o quedar sin él. Seguimientos está modelado, pero el envío automático no está construido.</desc>
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0 0 L12 7 L0 14 Z" fill="#5B6673"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="978" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Postventa: garantía y seguimiento</text>
+  <g font-weight="700" font-size="18" text-anchor="middle">
+    <rect x="1072" y="48" width="224" height="40" rx="8" fill="#EAF1FB" stroke="#1F5FBF"/>
+    <text x="1184" y="74" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1312" y="48" width="240" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="1432" y="74" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <text x="48" y="128" fill="#5B6673">PK = clave primaria · FK = vínculo · 1 = uno · 0..1 = opcional · N = muchos</text>
+  <g fill="#FDF3DC" stroke="#D9A441" stroke-width="2" stroke-dasharray="8 6">
+    <rect x="48" y="176" width="384" height="144" rx="12"/>
+    <rect x="608" y="176" width="384" height="144" rx="12"/>
+    <rect x="1168" y="176" width="384" height="144" rx="12" stroke="#1F5FBF" fill="#EAF1FB"/>
+    <rect x="1168" y="580" width="384" height="144" rx="12"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#8A5A00">
+    <text x="76" y="205">Bonus</text>
+    <text x="636" y="205">Bonus</text>
+    <text x="1196" y="205" fill="#1F5FBF">Reto</text>
+    <text x="1196" y="609">Bonus</text>
+  </g>
+  <g font-size="22" font-weight="700">
+    <text x="76" y="235">Marcas</text>
+    <text x="636" y="235">Vehículos de clientes</text>
+    <text x="1196" y="235">Citas</text>
+    <text x="1196" y="639">Estrategias GTM</text>
+  </g>
+  <g font-size="19" fill="#5B6673">
+    <text x="76" y="264">Definida en otro diagrama</text>
+    <text x="636" y="264">Definida en otro diagrama</text>
+    <text x="1196" y="264">Definida en otro diagrama</text>
+    <text x="1196" y="668">Definida en otro diagrama</text>
+  </g>
+  <text x="76" y="297">PK marca</text>
+  <text x="636" y="297">PK vehiculo_id · FK plan</text>
+  <text x="1196" y="297">PK cita_id · FK seguimiento</text>
+  <text x="1196" y="701">PK estrategia</text>
+  <g stroke="#D9A441" stroke-width="2" fill="#FDF3DC">
+    <rect x="48" y="488" width="384" height="328" rx="12"/>
+    <rect x="608" y="488" width="384" height="328" rx="12"/>
+  </g>
+  <g font-size="21" font-weight="700" fill="#8A5A00">
+    <text x="76" y="532">Bonus · Planes de servicio</text>
+    <text x="636" y="532">Bonus · Seguimientos</text>
+  </g>
+  <g font-weight="700">
+    <text x="76" y="577">PK   plan_id</text>
+    <text x="636" y="577">PK   seguimiento_id</text>
+  </g>
+  <text x="76" y="614">garantia_meses</text><text x="636" y="614">canal, plantilla</text>
+  <text x="76" y="648">garantia_km</text><text x="636" y="648">motivo</text>
+  <text x="76" y="682">primer_servicio_km</text><text x="636" y="682">estado</text>
+  <text x="76" y="716">regla</text><text x="636" y="716">respuesta</text>
+  <text x="76" y="750">estado</text><text x="636" y="750">km_respuesta</text>
+  <g fill="#5B6673">
+    <text x="76" y="790">FK   marca</text><text x="636" y="790">FK   vehiculo, estrategia</text>
+  </g>
+  <g fill="none" stroke="#5B6673" stroke-width="2.5" marker-end="url(#tip)">
+    <path data-field="Planes.marca" d="M144 488 V320"/>
+    <path data-field="Vehículos.plan" d="M672 320 V404 H368 V488"/>
+    <path data-field="Seguimientos.vehiculo" d="M800 488 V320"/>
+    <path data-field="Citas.seguimiento" d="M1232 320 V404 H928 V488"/>
+    <path data-field="Seguimientos.estrategia" d="M992 652 H1168"/>
+  </g>
+  <g font-size="19" fill="#5B6673">
+    <text x="160" y="410">se aplica a</text><text x="520" y="390" text-anchor="middle">tiene asignado</text>
+    <text x="816" y="410">vincula</text><text x="1080" y="390" text-anchor="middle">remite a</text>
+    <text x="1080" y="684" text-anchor="middle">sigue</text>
+  </g>
+  <g font-size="18" font-weight="700">
+    <text x="160" y="349">1</text><text x="160" y="471">N</text>
+    <text x="688" y="349">N</text><text x="384" y="471">1</text>
+    <text x="816" y="349">1</text><text x="816" y="471">N</text>
+    <text x="1248" y="349">N</text><text x="944" y="471">0..1</text>
+    <text x="1006" y="638">N</text><text x="1116" y="638">0..1</text>
+  </g>
+  <rect x="48" y="854" width="1504" height="76" rx="12" fill="#F5F7FA" stroke="#C9D1DB"/>
+  <text x="800" y="900" font-size="23" text-anchor="middle" font-weight="700" fill="#1B2430">Seguimientos está modelado; el envío automático no está construido</text>
+</svg>

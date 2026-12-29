@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1424" viewBox="0 0 1600 1424" role="img" aria-labelledby="titulo descripcion" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1B2430" font-size="20">
+  <title id="titulo">Qué pasa cuando Alex registra un interés de compra</title>
+  <desc id="descripcion">Primero se guarda la oportunidad y después se avisa. Durante la conversación, el cliente dice “Sí, regístrame” y da sus datos. Alex, en Atom, envía POST /v1/oportunidad al motor en Cloud Run. El motor valida y da formato al teléfono con prefijo +52 y al correo. Si detecta un posible error como gmial.com, pregunta antes de guardar. En una sola escritura atómica en Firestore crea la oportunidad y asigna al especialista de la marca. Repetir la solicitud no duplica el registro. El motor envía un correo al especialista por Gmail. Si el cliente pidió una prueba de manejo, crea en Calendar un evento por confirmar. El motor devuelve un folio V a Alex y Alex informa al cliente su folio y quién lo atenderá. Después, sin hacer esperar al cliente, una tarea cada 30 minutos lee los pendientes de Firestore, reintenta solo los avisos y eventos que fallaron, y crea o actualiza el contacto y la oportunidad en Airtable solo si hubo cambios. La validación, los avisos, la prueba de manejo y los reintentos son adicionales al reto.</desc>
+  <defs>
+    <marker id="flecha" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="14" refX="13" refY="7" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 Z" fill="#1B2430"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1424" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Qué pasa cuando Alex registra un interés de compra</text>
+  <text x="48" y="118" font-size="23" font-weight="700" fill="#1E7F4F">Primero se guarda, después se avisa.</text>
+  <g font-size="18" text-anchor="middle" font-weight="700">
+    <rect x="1080" y="90" width="216" height="40" rx="8" fill="#EAF1FB" stroke="#1F5FBF"/>
+    <text x="1188" y="116" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1312" y="90" width="240" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="1432" y="116" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <text x="48" y="208" font-size="23" font-weight="700">En la conversación</text>
+  <g fill="#F5F7FA" stroke="#C9D1DB" stroke-width="2">
+    <rect x="552" y="160" width="136" height="80" rx="10"/>
+    <rect x="696" y="160" width="136" height="80" rx="10"/>
+    <rect x="840" y="160" width="136" height="80" rx="10"/>
+    <rect x="984" y="160" width="136" height="80" rx="10"/>
+    <rect x="1128" y="160" width="136" height="80" rx="10"/>
+    <rect x="1272" y="160" width="136" height="80" rx="10"/>
+    <rect x="1416" y="160" width="136" height="80" rx="10"/>
+  </g>
+  <g font-size="21" font-weight="700" text-anchor="middle">
+    <text x="620" y="207">Cliente</text>
+    <text x="764" y="194">Alex</text>
+    <text x="908" y="194">Motor</text>
+    <text x="1052" y="207">Firestore</text>
+    <text x="1196" y="194">Gmail y</text>
+    <text x="1196" y="221">Calendar</text>
+    <text x="1340" y="194">Tarea</text>
+    <text x="1484" y="207">Airtable</text>
+    <g font-size="18" font-weight="400" fill="#5B6673">
+      <text x="764" y="220">Atom</text>
+      <text x="908" y="220">Cloud Run</text>
+      <text x="1340" y="220">Cada 30 min</text>
+    </g>
+  </g>
+  <g fill="#EAF1FB">
+    <rect x="48" y="284" width="480" height="70" rx="10"/>
+    <rect x="48" y="368" width="480" height="70" rx="10"/>
+    <rect x="48" y="596" width="480" height="130" rx="10"/>
+    <rect x="48" y="862" width="480" height="70" rx="10"/>
+    <rect x="48" y="946" width="480" height="70" rx="10"/>
+    <rect x="48" y="1268" width="480" height="108" rx="10"/>
+  </g>
+  <g fill="#FDF3DC" stroke="#D9A441">
+    <rect x="48" y="452" width="480" height="130" rx="10"/>
+    <rect x="48" y="740" width="480" height="108" rx="10"/>
+    <rect x="48" y="1100" width="480" height="70" rx="10"/>
+    <rect x="48" y="1184" width="480" height="70" rx="10"/>
+  </g>
+  <text x="72" y="312" font-size="21" font-weight="700" fill="#1F5FBF">1   Reto · Solicitud del cliente</text>
+  <text x="72" y="339">“Sí, regístrame” y sus datos.</text>
+  <text x="72" y="396" font-size="21" font-weight="700" fill="#1F5FBF">2   Reto · Alex llama al motor</text>
+  <text x="72" y="423">POST /v1/oportunidad</text>
+  <text x="72" y="482" font-size="21" font-weight="700" fill="#8A5A00">3   Bonus · Validación y formato</text>
+  <text x="72" y="510">Revisa el teléfono (+52) y el correo.</text>
+  <text x="72" y="538">Si detecta un posible error como</text>
+  <text x="72" y="566">gmial.com, pregunta sin guardar.</text>
+  <text x="72" y="626" font-size="21" font-weight="700" fill="#1F5FBF">4   Reto · Una escritura atómica</text>
+  <text x="72" y="654">Crea la oportunidad y asigna al</text>
+  <text x="72" y="682">especialista de la marca.</text>
+  <text x="72" y="710">Repetir la solicitud no la duplica.</text>
+  <text x="72" y="770" font-size="21" font-weight="700" fill="#8A5A00">5  Bonus · Correo al especialista</text>
+  <text x="72" y="800">Si pidió una prueba de manejo, crea</text>
+  <text x="72" y="828">un evento por confirmar en Calendar.</text>
+  <text x="72" y="890" font-size="21" font-weight="700" fill="#1F5FBF">6   Reto · Respuesta del motor</text>
+  <text x="72" y="917">Devuelve el folio V-... a Alex.</text>
+  <text x="72" y="974" font-size="21" font-weight="700" fill="#1F5FBF">7   Reto · Alex confirma</text>
+  <text x="72" y="1001">Indica el folio y quién lo atenderá.</text>
+  <rect x="48" y="1030" width="1504" height="56" rx="10" fill="#F5F7FA"/>
+  <text x="72" y="1066" font-size="23" font-weight="700">Después, sin que el cliente espere</text>
+  <g font-size="18" font-weight="700" text-anchor="middle" fill="#5B6673">
+    <text x="1052" y="1064">Firestore</text>
+    <text x="1196" y="1053">Gmail y</text>
+    <text x="1196" y="1075">Calendar</text>
+    <text x="1340" y="1064">Tarea</text>
+    <text x="1484" y="1064">Airtable</text>
+  </g>
+  <text x="72" y="1128" font-size="21" font-weight="700" fill="#8A5A00">8   Bonus · Cada 30 minutos</text>
+  <text x="72" y="1155">La tarea lee los pendientes.</text>
+  <text x="72" y="1212" font-size="21" font-weight="700" fill="#8A5A00">9   Bonus · Reintentos</text>
+  <text x="72" y="1239">Reintenta solo lo que falló.</text>
+  <text x="72" y="1298" font-size="21" font-weight="700" fill="#1F5FBF">10   Reto · Registro en Airtable</text>
+  <text x="72" y="1328">Crea o actualiza el contacto y la</text>
+  <text x="72" y="1356">oportunidad solo si hubo cambios.</text>
+
+  <g stroke="#C9D1DB" stroke-width="2" stroke-dasharray="7 6" fill="none">
+    <path d="M 620 240 V 295"/>
+    <path d="M 620 343 V 957"/>
+    <path d="M 764 240 V 295"/>
+    <path d="M 764 343 V 379"/>
+    <path d="M 764 427 V 873"/>
+    <path d="M 764 921 V 957"/>
+    <path d="M 908 240 V 379"/>
+    <path d="M 908 427 V 479"/>
+    <path d="M 908 555 V 637"/>
+    <path d="M 908 685 V 770"/>
+    <path d="M 908 818 V 873"/>
+    <path d="M 1052 240 V 637"/>
+    <path d="M 1052 685 V 774"/>
+    <path d="M 1052 814 V 1030"/>
+    <path d="M 1052 1086 V 1111"/>
+    <path d="M 1196 240 V 770"/>
+    <path d="M 1196 818 V 1030"/>
+    <path d="M 1196 1086 V 1115"/>
+    <path d="M 1196 1155 V 1195"/>
+    <path d="M 1340 240 V 1030"/>
+    <path d="M 1340 1086 V 1111"/>
+    <path d="M 1340 1159 V 1195"/>
+    <path d="M 1340 1243 V 1298"/>
+    <path d="M 1484 240 V 1030"/>
+    <path d="M 1484 1086 V 1298"/>
+  </g>
+  <g fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2">
+    <rect x="610" y="295" width="20" height="48" rx="5"/>
+    <rect x="754" y="295" width="20" height="48" rx="5"/>
+    <rect x="754" y="379" width="20" height="48" rx="5"/>
+    <rect x="898" y="379" width="20" height="48" rx="5"/>
+    <rect x="898" y="637" width="20" height="48" rx="5"/>
+    <rect x="1042" y="637" width="20" height="48" rx="5"/>
+    <rect x="898" y="873" width="20" height="48" rx="5"/>
+    <rect x="754" y="873" width="20" height="48" rx="5"/>
+    <rect x="754" y="957" width="20" height="48" rx="5"/>
+    <rect x="610" y="957" width="20" height="48" rx="5"/>
+    <rect x="1330" y="1298" width="20" height="48" rx="5"/>
+    <rect x="1474" y="1298" width="20" height="48" rx="5"/>
+  </g>
+  <g fill="#FDF3DC" stroke="#D9A441" stroke-width="2">
+    <rect x="898" y="479" width="20" height="76" rx="5"/>
+    <rect x="898" y="770" width="20" height="48" rx="5"/>
+    <rect x="1186" y="770" width="20" height="48" rx="5"/>
+    <rect x="1330" y="1111" width="20" height="48" rx="5"/>
+    <rect x="1042" y="1111" width="20" height="48" rx="5"/>
+    <rect x="1330" y="1195" width="20" height="48" rx="5"/>
+    <rect x="1186" y="1195" width="20" height="48" rx="5"/>
+  </g>
+  <g stroke="#1B2430" stroke-width="3" stroke-linejoin="round" fill="none" marker-end="url(#flecha)">
+    <path d="M 630 319 H 754"/>
+    <path d="M 774 403 H 898"/>
+    <path d="M 918 497 H 988 V 537 H 918"/>
+    <path d="M 918 661 H 1042"/>
+    <path d="M 918 794 H 1186"/>
+    <path d="M 898 897 H 774"/>
+    <path d="M 754 981 H 630"/>
+    <path d="M 1330 1135 H 1062"/>
+    <path d="M 1330 1219 H 1206"/>
+    <path d="M 1350 1322 H 1474"/>
+  </g>
+  <g font-size="20" font-weight="700" text-anchor="middle" fill="#1F5FBF">
+    <text x="692" y="306">1</text>
+    <text x="836" y="390">2</text>
+    <text x="953" y="484" fill="#8A5A00">3</text>
+    <text x="980" y="648">4</text>
+    <text x="980" y="781" fill="#8A5A00">5</text>
+    <text x="836" y="884">6</text>
+    <text x="692" y="968">7</text>
+    <text x="1268" y="1122" fill="#8A5A00">8</text>
+    <text x="1268" y="1206" fill="#8A5A00">9</text>
+    <text x="1412" y="1309">10</text>
+  </g>
+</svg>

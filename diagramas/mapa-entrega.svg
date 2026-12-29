@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1B2430" font-size="20" role="img" aria-labelledby="title desc" xml:lang="es-MX">
+  <title id="title">Lo que pide el reto y lo que se agregó</title>
+  <desc id="desc">Cuatro columnas corresponden a las carpetas de la entrega. Las palomitas indican requisitos cumplidos, las estrellas identifican los opcionales del reto y los signos más indican otros bonus. En Flujo conversacional, Alex distingue Ventas de Taller en lenguaje natural, asesora con la base de conocimiento, capta seis datos de ventas y solicita motivo, placa, fecha y hora para taller. También prioriza emergencias, agenda pruebas de manejo, separa el regateo del presupuesto y protege datos ajenos. El CRM propio en Airtable supera el requisito de más de dos tablas relacionadas con 17 tablas y 29 relaciones. Calcula la garantía por auto, documenta los ajustes del catálogo y permite auditar las decisiones del motor. En Automatización, Ventas crea o actualiza el contacto y el interés. Taller registra el caso y agenda en Google Calendar. Los opcionales del reto son el correo automático al asesor y la validación de correo y teléfono. También se evitan duplicados, se reintenta cada 30 minutos y se publica el catálogo a diario. En Testbed se documentaron 58 pruebas frente al mínimo de 10 y se verificó la fidelidad al catálogo. Se leyeron las conversaciones completas, se repitieron llamadas al motor real y se realizaron 174 pruebas de código y 20,000 conversaciones aleatorias. Se detectaron las 15 mutaciones de reglas.</desc>
+  <rect x="0" y="0" width="1600" height="960" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Lo que pide el reto y lo que se agregó</text>
+  <g font-size="18" font-weight="700" text-anchor="middle">
+    <rect x="1056" y="48" width="240" height="40" rx="8" fill="#EAF1FB" stroke="#1F5FBF"/>
+    <text x="1176" y="75" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1312" y="48" width="240" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="1432" y="75" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <g font-size="22" font-weight="700">
+    <g fill="#F5F7FA" stroke="#C9D1DB">
+      <rect x="48" y="126" width="44" height="44" rx="8"/>
+      <rect x="430" y="126" width="44" height="44" rx="8"/>
+      <rect x="812" y="126" width="44" height="44" rx="8"/>
+      <rect x="1194" y="126" width="44" height="44" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="70" y="156">1</text>
+      <text x="452" y="156">2</text>
+      <text x="834" y="156">3</text>
+      <text x="1216" y="156">4</text>
+    </g>
+    <text x="108" y="156">Flujo conversacional</text>
+    <text x="490" y="156">CRM</text>
+    <text x="872" y="156">Automatización</text>
+    <text x="1254" y="156">Testbed</text>
+  </g>
+
+  <g fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2">
+    <rect x="48" y="194" width="358" height="306" rx="12"/>
+    <rect x="430" y="194" width="358" height="306" rx="12"/>
+    <rect x="812" y="194" width="358" height="306" rx="12"/>
+    <rect x="1194" y="194" width="358" height="306" rx="12"/>
+  </g>
+  <g font-size="22" font-weight="700" fill="#1F5FBF">
+    <text x="72" y="232">Reto</text>
+    <text x="454" y="232">Reto</text>
+    <text x="836" y="232">Reto</text>
+    <text x="1218" y="232">Reto</text>
+  </g>
+  <g fill="none" stroke="#1E7F4F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path class="check" d="M72 266 L78 272 L90 258"/>
+    <path class="check" d="M72 323 L78 329 L90 315"/>
+    <path class="check" d="M72 380 L78 386 L90 372"/>
+    <path class="check" d="M72 437 L78 443 L90 429"/>
+    <path class="check" d="M454 266 L460 272 L472 258"/>
+    <path class="check" d="M454 323 L460 329 L472 315"/>
+    <path class="check" d="M836 266 L842 272 L854 258"/>
+    <path class="check" d="M836 323 L842 329 L854 315"/>
+    <path class="check" d="M1218 266 L1224 272 L1236 258"/>
+    <path class="check" d="M1218 323 L1224 329 L1236 315"/>
+  </g>
+  <text x="104" y="274">Distingue Ventas de Taller</text>
+  <text x="104" y="299">en lenguaje natural</text>
+  <text x="104" y="331">Asesora con la base</text>
+  <text x="104" y="356">de conocimiento</text>
+  <text x="104" y="388">Captura los 6 datos</text>
+  <text x="104" y="413">de ventas</text>
+  <text x="104" y="445">Captura motivo, placa,</text>
+  <text x="104" y="470">fecha y hora</text>
+
+  <text x="486" y="274">CRM propio en Airtable</text>
+  <text x="486" y="331">Más de 2 tablas</text>
+  <text x="486" y="356">relacionadas</text>
+  <text x="868" y="274">Ventas crea o actualiza</text>
+  <text x="868" y="299">el contacto y el interés</text>
+  <text x="868" y="331">Taller registra el caso</text>
+  <text x="868" y="356">y agenda la cita en</text>
+  <text x="868" y="381">Google Calendar</text>
+  <text x="1250" y="274">Reporte con al menos</text>
+  <text x="1250" y="299">10 pruebas</text>
+  <text x="1250" y="331">Respuestas fieles</text>
+  <text x="1250" y="356">al catálogo</text>
+  <g fill="#1F5FBF" font-weight="700">
+    <text x="454" y="426" font-size="30">17 tablas</text>
+    <text x="454" y="462" font-size="22">29 relaciones</text>
+    <text x="1218" y="426" font-size="30">58 pruebas</text>
+    <text x="1218" y="462" font-size="22">documentadas</text>
+  </g>
+
+  <g fill="#FDF3DC" stroke="#D9A441" stroke-width="2">
+    <rect x="48" y="520" width="358" height="392" rx="12"/>
+    <rect x="430" y="520" width="358" height="392" rx="12"/>
+    <rect x="812" y="520" width="358" height="392" rx="12"/>
+    <rect x="1194" y="520" width="358" height="392" rx="12"/>
+  </g>
+  <g fill="#8A5A00" font-size="22" font-weight="700">
+    <text x="72" y="560">Bonus</text>
+    <text x="454" y="560">Bonus</text>
+    <text x="836" y="560">Bonus</text>
+    <text x="1218" y="560">Bonus</text>
+  </g>
+  <g fill="#8A5A00">
+    <text x="836" y="587" font-size="18">Estrella = Bonus del reto</text>
+    <path class="star" d="M845 600 L848 607 L856 608 L850 613 L852 621 L845 617 L838 621 L840 613 L834 608 L842 607 Z"/>
+    <path class="star" d="M845 662 L848 669 L856 670 L850 675 L852 683 L845 679 L838 683 L840 675 L834 670 L842 669 Z"/>
+  </g>
+  <g stroke="#8A5A00" stroke-width="4" stroke-linecap="round" fill="none">
+    <path class="plus" d="M73 611 H89 M81 603 V619"/>
+    <path class="plus" d="M73 673 H89 M81 665 V681"/>
+    <path class="plus" d="M73 735 H89 M81 727 V743"/>
+    <path class="plus" d="M73 797 H89 M81 789 V805"/>
+    <path class="plus" d="M455 611 H471 M463 603 V619"/>
+    <path class="plus" d="M455 673 H471 M463 665 V681"/>
+    <path class="plus" d="M455 735 H471 M463 727 V743"/>
+    <path class="plus" d="M837 735 H853 M845 727 V743"/>
+    <path class="plus" d="M837 797 H853 M845 789 V805"/>
+    <path class="plus" d="M837 859 H853 M845 851 V867"/>
+    <path class="plus" d="M1219 611 H1235 M1227 603 V619"/>
+    <path class="plus" d="M1219 673 H1235 M1227 665 V681"/>
+    <path class="plus" d="M1219 735 H1235 M1227 727 V743"/>
+    <path class="plus" d="M1219 797 H1235 M1227 789 V805"/>
+    <path class="plus" d="M1219 859 H1235 M1227 851 V867"/>
+  </g>
+  <text x="104" y="618">Emergencia primero,</text>
+  <text x="104" y="643">trámite después</text>
+  <text x="104" y="680">Prueba de manejo</text>
+  <text x="104" y="705">agendada</text>
+  <text x="104" y="742">Regateo separado</text>
+  <text x="104" y="767">del presupuesto</text>
+  <text x="104" y="804">Datos ajenos protegidos</text>
+
+  <text x="486" y="618">Garantía calculada</text>
+  <text x="486" y="643">por auto</text>
+  <text x="486" y="680">Cada ajuste del catálogo</text>
+  <text x="486" y="705">incluye su evidencia</text>
+  <text x="486" y="742">Decisiones del motor</text>
+  <text x="486" y="767">auditables</text>
+
+  <text x="868" y="618">Correo automático</text>
+  <text x="868" y="643">al asesor</text>
+  <text x="868" y="680">Validación de correo</text>
+  <text x="868" y="705">y teléfono</text>
+  <text x="868" y="742">Sin registros duplicados</text>
+  <text x="868" y="804">Reintentos cada</text>
+  <text x="868" y="829">30 minutos</text>
+  <text x="868" y="866">Catálogo publicado</text>
+  <text x="868" y="891">a diario</text>
+
+  <text x="1250" y="618">Lectura completa de</text>
+  <text x="1250" y="643">cada conversación</text>
+  <text x="1250" y="680">Llamadas repetidas</text>
+  <text x="1250" y="705">contra el motor real</text>
+  <text x="1250" y="742">174 pruebas de código</text>
+  <text x="1250" y="804">20,000 conversaciones</text>
+  <text x="1250" y="829">aleatorias</text>
+  <text x="1250" y="866">15 mutaciones de reglas,</text>
+  <text x="1250" y="891">15 detectadas</text>
+</svg>

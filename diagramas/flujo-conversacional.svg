@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1336" viewBox="0 0 1600 1336" role="img" aria-labelledby="titulo descripcion" xml:lang="es-MX" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="21" fill="#1B2430">
+  <title id="titulo">Flujo conversacional de Alex</title>
+  <desc id="descripcion">Alex recibe un mensaje de WhatsApp o del simulador. Saluda y reconoce la intención en lenguaje natural. En cualquier momento, ante humo, problemas de frenos o un choque, prioriza la seguridad y el 911. Cuando el cliente está a salvo, Alex retoma la decisión entre compra y taller. El cliente puede cambiar de rama sin reiniciar la conversación. En Ventas, identificar el perfil es un bonus. El novato no da datos básicos, el tradicional indica presupuesto, año, modelo o color y el técnico comparte datos técnicos. Alex obtiene contexto en un máximo de tres mensajes, con hasta tres preguntas. priorizar_marca recomienda según los intereses y muestra versión y precio del catálogo. Alex solicita nombre, correo, teléfono, marca, modelo y tiempo de compra. registrar_oportunidad devuelve un folio V y asigna un especialista de la marca. La prueba de manejo es opcional. En Taller, pregunta si el motivo es mantenimiento, falla mecánica u hojalatería y pintura. Ubica el auto con placa y RFC. Si no hay coincidencia, responde con amabilidad sin revelar qué dato falló ni datos ajenos. Si coincide, solicita fecha y hora deseadas. registrar_caso_taller genera un folio T, asigna asesor por turno y agenda la cita. Al terminar cualquiera de las ramas, Alex actualiza tipificación, campos, etiquetas y etapa. Si el cliente pide una persona o se pierde el contexto, asigna a Atención. Al terminar la conversación, cierra. Si no hay respuesta, pausa y cierra. La atención de emergencias, la prueba de manejo, el RFC y la protección de datos también son adicionales al reto.</desc>
+  <defs>
+    <marker id="flecha" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M 0 0 L 12 7 L 0 14 Z" fill="#5B6673"/>
+    </marker>
+    <marker id="regreso" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="14" refX="0" refY="7" orient="auto">
+      <path d="M 12 0 L 0 7 L 12 14 Z" fill="#5B6673"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1336" fill="#FFFFFF"/>
+  <text x="48" y="76" font-size="34" font-weight="700">Flujo conversacional de Alex</text>
+  <g font-size="18" text-anchor="middle" font-weight="700">
+    <rect x="1080" y="48" width="216" height="40" rx="8" fill="#EAF1FB" stroke="#1F5FBF"/>
+    <text x="1188" y="74" fill="#1F5FBF">Reto · Requisito</text>
+    <rect x="1312" y="48" width="240" height="40" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+    <text x="1432" y="74" fill="#8A5A00">Bonus · Adicional</text>
+  </g>
+  <g text-anchor="middle">
+    <g stroke="#C9D1DB" stroke-width="2" fill="#F5F7FA">
+      <rect x="48" y="124" width="384" height="132" rx="12"/>
+      <rect x="480" y="124" width="640" height="132" rx="12"/>
+      <rect x="1168" y="124" width="384" height="132" rx="12" fill="#FDF3DC" stroke="#D9A441"/>
+    </g>
+    <text x="240" y="182" font-weight="700" font-size="23">Mensaje del cliente</text>
+    <text x="240" y="218">WhatsApp o simulador</text>
+    <text x="800" y="164" font-weight="700" font-size="23">Recepción (Alex)</text>
+    <text x="800" y="198">Saluda y hace una pregunta de apertura.</text>
+    <text x="800" y="228">Entiende la intención en lenguaje natural.</text>
+    <g fill="#8A5A00" font-size="20">
+      <text x="1360" y="154" font-weight="700" font-size="21">Bonus · Emergencia</text>
+      <text x="1360" y="182" font-weight="700">En cualquier momento</text>
+      <text x="1360" y="211">Si hay humo, falla de frenos</text>
+      <text x="1360" y="238">o choque, seguridad y 911.</text>
+    </g>
+    <text x="1312" y="295" font-size="19" fill="#5B6673">Cuando está a salvo, continúa</text>
+    <rect x="480" y="292" width="640" height="96" rx="12" fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2"/>
+    <text x="800" y="330" font-size="23" font-weight="700" fill="#1F5FBF">¿Compra o taller?</text>
+    <text x="800" y="364">Puede cambiar de rama sin volver a empezar.</text>
+  </g>
+  <g stroke="#C9D1DB" stroke-width="2" fill="#F5F7FA">
+    <rect class="panel" x="48" y="424" width="720" height="644" rx="12"/>
+    <rect class="panel" x="832" y="424" width="720" height="644" rx="12"/>
+  </g>
+  <g fill="#1F5FBF" font-size="23" font-weight="700" text-anchor="middle">
+    <rect x="80" y="440" width="656" height="48" rx="8" fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2"/>
+    <text x="408" y="472">Reto · Ventas</text>
+    <rect x="864" y="440" width="656" height="48" rx="8" fill="#EAF1FB" stroke="#1F5FBF" stroke-width="2"/>
+    <text x="1192" y="472">Reto · Taller</text>
+  </g>
+  <g font-size="22" font-weight="700" fill="#1F5FBF">
+    <text x="80" y="680">2</text>
+    <text x="80" y="770">3</text>
+    <text x="80" y="860">4</text>
+    <text x="80" y="950">5</text>
+  </g>
+  <rect x="80" y="504" width="656" height="140" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+  <g font-size="20" fill="#8A5A00">
+    <text x="104" y="532" font-size="21" font-weight="700">1 · Bonus · Identifica el perfil (ICP)</text>
+    <g font-weight="700">
+      <text x="104" y="566">Novato</text>
+      <text x="104" y="596">Tradicional</text>
+      <text x="104" y="626">Técnico</text>
+    </g>
+    <text x="268" y="566">No proporciona datos básicos.</text>
+    <text x="268" y="596">Da presupuesto, año, modelo o color.</text>
+    <text x="268" y="626">Comparte datos técnicos.</text>
+  </g>
+  <text x="120" y="680" font-size="22" font-weight="700">Hace hasta 3 preguntas</text>
+  <text x="120" y="714">Obtiene el contexto en un máximo de 3 mensajes.</text>
+  <text x="120" y="770" font-size="22" font-weight="700">El motor prioriza la marca según los intereses</text>
+  <text x="120" y="804" font-size="20">priorizar_marca muestra versión y precio del catálogo.</text>
+  <text x="120" y="860" font-size="22" font-weight="700">Captura los seis datos de venta</text>
+  <text x="120" y="894" font-size="19">Nombre, correo, teléfono, marca, modelo y tiempo de compra.</text>
+  <text x="120" y="950" font-size="22" font-weight="700">registrar_oportunidad</text>
+  <text x="120" y="984">Genera el folio V y asigna al especialista de marca.</text>
+  <rect x="80" y="1002" width="656" height="46" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+  <text x="104" y="1032" font-size="20" font-weight="700" fill="#8A5A00">Bonus · Prueba de manejo opcional</text>
+  <g font-size="22" font-weight="700" fill="#1F5FBF">
+    <text x="864" y="532">1</text>
+    <text x="864" y="680">2</text>
+    <text x="864" y="860">3</text>
+    <text x="864" y="950">4</text>
+  </g>
+  <text x="904" y="532" font-size="22" font-weight="700">Pregunta el motivo de la visita</text>
+  <text x="904" y="566">Mantenimiento</text>
+  <text x="904" y="596">Falla mecánica</text>
+  <text x="904" y="626">Hojalatería y pintura</text>
+  <text x="904" y="680" font-size="22" font-weight="700">Ubica el auto con la placa</text>
+  <rect x="864" y="704" width="656" height="112" rx="8" fill="#FDF3DC" stroke="#D9A441"/>
+  <g fill="#8A5A00" font-size="20">
+    <text x="888" y="736" font-weight="700">Bonus · También solicita el RFC</text>
+    <text x="888" y="766">Si no coincide, responde con amabilidad.</text>
+    <text x="888" y="796">No indica qué dato falló ni revela datos ajenos.</text>
+  </g>
+  <text x="904" y="860" font-size="22" font-weight="700">Si coincide, pregunta por la cita</text>
+  <text x="904" y="894">Solicita la fecha y la hora deseadas.</text>
+  <text x="904" y="950" font-size="22" font-weight="700">registrar_caso_taller</text>
+  <text x="904" y="984">Genera el folio T, asigna un asesor por turno</text>
+  <text x="904" y="1014">y agenda la cita.</text>
+  <g text-anchor="middle">
+    <rect x="48" y="1104" width="1504" height="64" rx="12" fill="#F5F7FA" stroke="#C9D1DB" stroke-width="2"/>
+    <text x="800" y="1144" font-size="23" font-weight="700" fill="#1B2430">Al terminar, Alex actualiza tipificación, campos, etiquetas y etapa</text>
+    <g fill="#FFFFFF" stroke="#C9D1DB" stroke-width="2">
+      <rect x="48" y="1204" width="352" height="84" rx="12"/>
+      <rect x="432" y="1204" width="352" height="84" rx="12"/>
+      <rect x="816" y="1204" width="352" height="84" rx="12"/>
+      <rect x="1200" y="1204" width="352" height="84" rx="12"/>
+    </g>
+    <g font-weight="700" font-size="21">
+      <text x="224" y="1238">Persona del equipo</text>
+      <text x="608" y="1238">Conversación terminada</text>
+      <text x="992" y="1238">Sin respuesta</text>
+      <text x="1376" y="1238">Error de contexto</text>
+    </g>
+    <g fill="#5B6673">
+      <text x="224" y="1268">Asigna a Atención</text>
+      <text x="608" y="1268">Cierra</text>
+      <text x="992" y="1268">Pausa y cierra</text>
+      <text x="1376" y="1268">Asigna a Atención</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#5B6673" stroke-width="3" stroke-linejoin="round" marker-end="url(#flecha)">
+    <path d="M 432 190 H 480"/>
+    <path d="M 1120 190 H 1168"/>
+    <path d="M 1504 256 V 312 H 1120"/>
+    <path d="M 800 256 V 292"/>
+    <path d="M 480 340 H 408 V 424"/>
+    <path d="M 1120 340 H 1192 V 424"/>
+    <path d="M 768 464 H 832" marker-start="url(#regreso)"/>
+    <path d="M 408 1068 V 1104"/>
+    <path d="M 1192 1068 V 1104"/>
+    <path d="M 224 1168 V 1204"/>
+    <path d="M 608 1168 V 1204"/>
+    <path d="M 992 1168 V 1204"/>
+    <path d="M 1376 1168 V 1204"/>
+  </g>
+</svg>
