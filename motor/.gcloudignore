@@ -1,0 +1,18 @@
+# Solo sube lo que necesita el servicio
+*
+!index.mjs
+!servidor.mjs
+!conversar.mjs
+!priorizar.mjs
+!firestore.mjs
+!airtable.mjs
+!publicacion.mjs
+!diario.mjs
+!package.json
+!taller.mjs
+!avisos.mjs
+!crm.mjs
+!calendario.mjs
+!ventas.mjs
+!gmail.mjs
+!contacto.mjs

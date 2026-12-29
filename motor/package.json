@@ -1,0 +1,7 @@
+{
+  "name": "motor-marca",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node index.mjs", "test": "node --test" }
+}

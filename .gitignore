@@ -1,0 +1,18 @@
+# Lista blanca: solo se publica la entrega. Todo lo demás queda fuera por defecto.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/diagramas/
+!/1-flujo-conversacional/
+!/2-crm/
+!/3-automatizacion/
+!/4-testbed/
+!/airtable/
+!/infra/
+!/motor/
+
+/infra/entorno.sh
+/infra/vista-cortex-v16.png
+*.har
+node_modules/

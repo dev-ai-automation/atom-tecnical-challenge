@@ -1,0 +1,4 @@
+* text=auto
+*.sh text eol=lf
+4-testbed/evaluaciones/*/evaluacion.json -text
+*.png binary
