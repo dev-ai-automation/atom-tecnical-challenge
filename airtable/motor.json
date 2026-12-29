@@ -1,0 +1,148 @@
+{
+ "senales": [
+  {
+   "senal": "marca_mencionada",
+   "dimension": "Marca",
+   "ejemplos": "\"Busco un Mazda\", \"Kia o Nissan\"",
+   "efecto": "{\"tipo\": \"igual\", \"campo\": \"marca\", \"filtro\": true, \"alias\": {\"Volkswagen\": \"VW\", \"Chevy\": \"Chevrolet\"}}",
+   "confianza": 1,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "modelo_mencionado",
+   "dimension": "Marca",
+   "ejemplos": "\"El Versa\", \"una Tucson\"",
+   "efecto": "{\"tipo\": \"igual\", \"campo\": \"modelo\", \"filtro\": true}",
+   "confianza": 1,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "marca_de_anuncio",
+   "dimension": "Marca",
+   "ejemplos": "Llegó desde un anuncio de la marca; el cliente no la pidió",
+   "efecto": "{\"tipo\": \"igual\", \"campo\": \"marca\", \"ajeno_al_cliente\": true, \"alias\": {\"Volkswagen\": \"VW\", \"Chevy\": \"Chevrolet\"}}",
+   "confianza": 0.5,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "uso_familiar",
+   "dimension": "Uso",
+   "ejemplos": "\"Un auto familiar\", \"somos cinco\". Sugiere cabeza de hogar, no lo prueba",
+   "efecto": "{\"tipo\": \"tabla\", \"campo\": \"carroceria\", \"valores\": {\"SUV\": 1, \"Crossover\": 0.8, \"Sedán\": 0.7, \"SUV 4x4\": 0.4, \"Hatchback\": 0.3, \"Pick-up\": 0.3}}",
+   "confianza": 0.6,
+   "pregunta": "¿Para qué lo usarías principalmente: familia, trabajo, ciudad o aventura?",
+   "activa": true
+  },
+  {
+   "senal": "uso_trabajo",
+   "dimension": "Uso",
+   "ejemplos": "\"Para cargar material\", \"para la obra\"",
+   "efecto": "{\"tipo\": \"tabla\", \"campo\": \"carroceria\", \"valores\": {\"Pick-up\": 1, \"SUV\": 0.4, \"SUV 4x4\": 0.4}}",
+   "confianza": 0.6,
+   "pregunta": "¿Para qué lo usarías principalmente: familia, trabajo, ciudad o aventura?",
+   "activa": true
+  },
+  {
+   "senal": "uso_ciudad",
+   "dimension": "Uso",
+   "ejemplos": "\"Para ir a la oficina\", \"que sea fácil de estacionar\"",
+   "efecto": "{\"tipo\": \"tabla\", \"campo\": \"carroceria\", \"valores\": {\"Hatchback\": 1, \"Sedán\": 0.8, \"Crossover\": 0.6, \"SUV\": 0.4}}",
+   "confianza": 0.6,
+   "pregunta": "¿Para qué lo usarías principalmente: familia, trabajo, ciudad o aventura?",
+   "activa": true
+  },
+  {
+   "senal": "uso_aventura",
+   "dimension": "Uso",
+   "ejemplos": "\"Para terracería\", \"salir a acampar\"",
+   "efecto": "{\"tipo\": \"tabla\", \"campo\": \"carroceria\", \"valores\": {\"SUV 4x4\": 1, \"Pick-up\": 0.8, \"SUV\": 0.7, \"Crossover\": 0.4}}",
+   "confianza": 0.6,
+   "pregunta": "¿Para qué lo usarías principalmente: familia, trabajo, ciudad o aventura?",
+   "activa": true
+  },
+  {
+   "senal": "presupuesto_maximo",
+   "dimension": "Presupuesto",
+   "ejemplos": "\"Hasta 400 mil\". Valor en pesos, solo número",
+   "efecto": "{\"tipo\": \"tope\", \"campo\": \"precio_descuento\", \"holgura\": 0.05, \"filtro\": true}",
+   "confianza": 1,
+   "pregunta": "¿Cuál es tu presupuesto máximo?",
+   "activa": true
+  },
+  {
+   "senal": "carroceria_deseada",
+   "dimension": "Carrocería",
+   "ejemplos": "\"Una SUV\", \"camioneta\", \"sedán\"",
+   "efecto": "{\"tipo\": \"familia\", \"campo\": \"carroceria\", \"filtro\": true, \"valores\": {\"SUV\": [\"SUV\", \"SUV 4x4\", \"Crossover\"], \"Sedán\": [\"Sedán\"], \"Hatchback\": [\"Hatchback\"], \"Pick-up\": [\"Pick-up\"], \"Camioneta\": [\"SUV\", \"SUV 4x4\", \"Crossover\", \"Pick-up\"]}}",
+   "confianza": 1,
+   "pregunta": "¿Prefieres sedán, SUV, hatchback o pick-up?",
+   "activa": true
+  },
+  {
+   "senal": "transmision_deseada",
+   "dimension": "Técnico",
+   "ejemplos": "\"Automático\", \"estándar\"",
+   "efecto": "{\"tipo\": \"familia\", \"campo\": \"transmision\", \"filtro\": true, \"alias\": {\"Estándar\": \"Manual\", \"Automático\": \"Automática\"}, \"valores\": {\"Manual\": [\"Manual 5v\", \"Manual 6v\"], \"Automática\": [\"Automática 4v\", \"Automática 6v\", \"Automática 8v\", \"Automática 10v\", \"Auto 8v\", \"Tiptronic 6v\", \"Tiptronic 8v\", \"CVT\", \"CVT (Engranaje)\"]}}",
+   "confianza": 1,
+   "pregunta": "¿Lo prefieres manual o automático?",
+   "activa": true
+  },
+  {
+   "senal": "combustible_deseado",
+   "dimension": "Técnico",
+   "ejemplos": "\"Híbrido\", \"diésel\"",
+   "efecto": "{\"tipo\": \"familia\", \"campo\": \"combustible\", \"filtro\": true, \"valores\": {\"Gasolina\": [\"Gasolina\"], \"Diésel\": [\"Diesel\"], \"Híbrido\": [\"Híbrido\", \"Híbrido P.\"]}}",
+   "confianza": 1,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "potencia_alta",
+   "dimension": "Técnico",
+   "ejemplos": "\"Que tenga buenos caballos\", \"que jale\"",
+   "efecto": "{\"tipo\": \"mayor\", \"campo\": \"hp\"}",
+   "confianza": 1,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "torque_alto",
+   "dimension": "Técnico",
+   "ejemplos": "\"Buen torque\", \"para remolcar\"",
+   "efecto": "{\"tipo\": \"mayor\", \"campo\": \"torque_nm\"}",
+   "confianza": 1,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "color_deseado",
+   "dimension": "Preferencia",
+   "ejemplos": "\"Lo quiero rojo\"",
+   "efecto": "{\"tipo\": \"igual\", \"campo\": \"color\"}",
+   "confianza": 0.7,
+   "pregunta": null,
+   "activa": true
+  },
+  {
+   "senal": "anio_deseado",
+   "dimension": "Preferencia",
+   "ejemplos": "\"Que sea 2026\"",
+   "efecto": "{\"tipo\": \"igual\", \"campo\": \"anio\"}",
+   "confianza": 0.9,
+   "pregunta": null,
+   "activa": true
+  }
+ ],
+ "pesos": [
+  {
+   "version": "v1",
+   "pesos": "{\"Marca\": 0.3, \"Presupuesto\": 0.25, \"Uso\": 0.2, \"Carrocería\": 0.1, \"Técnico\": 0.1, \"Preferencia\": 0.05}",
+   "umbral_empate": 0.05,
+   "estado": "Activa",
+   "motivo": "Punto de partida por criterio, sin datos reales de clientes. La marca que pide el cliente manda siempre; el peso Marca solo aplica a la que viene de un anuncio."
+  }
+ ]
+}

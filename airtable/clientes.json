@@ -1,0 +1,683 @@
+{
+ "asesores": [
+  {
+   "asesor_id": "asesor-1",
+   "nombre": "Mariana Solís",
+   "correo": "asesor1@example.com",
+   "orden": 1,
+   "activo": true,
+   "area": "Taller"
+  },
+  {
+   "asesor_id": "asesor-2",
+   "nombre": "Héctor Arriaga",
+   "correo": "asesor2@example.com",
+   "orden": 2,
+   "activo": true,
+   "area": "Taller"
+  },
+  {
+   "asesor_id": "asesor-3",
+   "nombre": "Daniela Montes",
+   "correo": "asesor3@example.com",
+   "orden": 3,
+   "activo": true,
+   "area": "Taller"
+  },
+  {
+   "asesor_id": "ventas-1",
+   "nombre": "Renata Cuevas",
+   "correo": "ventas1@example.com",
+   "orden": 4,
+   "activo": true,
+   "area": "Ventas",
+   "marcas": "Nissan,Toyota,Mazda,Suzuki"
+  },
+  {
+   "asesor_id": "ventas-2",
+   "nombre": "Óscar Beltrán",
+   "correo": "ventas2@example.com",
+   "orden": 5,
+   "activo": true,
+   "area": "Ventas",
+   "marcas": "Kia,Hyundai,Chevrolet,Ford"
+  },
+  {
+   "asesor_id": "ventas-3",
+   "nombre": "Fernanda Ibáñez",
+   "correo": "ventas3@example.com",
+   "orden": 6,
+   "activo": true,
+   "area": "Ventas",
+   "marcas": "VW,BMW,Renault"
+  }
+ ],
+ "clientes": [
+  {
+   "rfc": "SOTR880412QX0",
+   "tipo": "Persona física",
+   "nombre": "Rosa Isela Sosa Tamayo",
+   "correo": "cliente01@example.com",
+   "aviso_privacidad": "2026-02-14",
+   "icp": "Novato",
+   "sintetico": true,
+   "notas": "Mamá de dos; compra por espacio y seguridad, no por ficha técnica."
+  },
+  {
+   "rfc": "CAME020915QX1",
+   "tipo": "Persona física",
+   "nombre": "Emiliano Cano Medrano",
+   "correo": "cliente02@example.com",
+   "aviso_privacidad": "2025-07-19",
+   "icp": "Novato",
+   "sintetico": true,
+   "notas": "Primer empleo y primer auto, a crédito."
+  },
+  {
+   "rfc": "LUBG590227QX0",
+   "tipo": "Persona física",
+   "nombre": "Guadalupe Luna Barrera",
+   "correo": "cliente03@example.com",
+   "aviso_privacidad": "2025-05-10",
+   "icp": "Novato",
+   "sintetico": true,
+   "notas": "La dueña es la mamá; quien escribe es su hijo Iván."
+  },
+  {
+   "rfc": "VIAJ790630QX0",
+   "tipo": "Persona física",
+   "nombre": "Jorge Villa Aranda",
+   "correo": "cliente04@example.com",
+   "aviso_privacidad": "2023-11-25",
+   "icp": "Tradicional",
+   "sintetico": true,
+   "notas": "Paga de contado; un auto para diario y otro de fin de semana. Una garantía vigente y otra vencida."
+  },
+  {
+   "rfc": "REOP850118QX0",
+   "tipo": "Persona física",
+   "nombre": "Paulina Reyes Ocampo",
+   "correo": "cliente05@example.com",
+   "aviso_privacidad": "2025-03-08",
+   "icp": "Tradicional",
+   "sintetico": true,
+   "notas": "Familia de cuatro con dos autos y dos garantías vigentes a la vez."
+  },
+  {
+   "rfc": "GAMT720804QX0",
+   "tipo": "Persona física",
+   "nombre": "Tomás Gallegos Mora",
+   "correo": "cliente06@example.com",
+   "aviso_privacidad": "2025-04-12",
+   "icp": "Tradicional",
+   "sintetico": true,
+   "notas": "Contratista; la usa a diario en obra."
+  },
+  {
+   "rfc": "RSX150320QX0",
+   "tipo": "Persona moral",
+   "nombre": "Repartos Sintéticos SA de CV",
+   "correo": "cliente07@example.com",
+   "aviso_privacidad": "2025-08-18",
+   "icp": "Tradicional",
+   "sintetico": true,
+   "notas": "Persona moral con flotilla; escribe la encargada. Tres autos iguales que solo distingue la placa."
+  },
+  {
+   "rfc": "BEHS830511QX0",
+   "tipo": "Persona física",
+   "nombre": "Sergio Benítez Huerta",
+   "correo": "cliente08@example.com",
+   "aviso_privacidad": "2025-06-28",
+   "icp": "Técnico",
+   "sintetico": true,
+   "notas": "Jala remolque; compara torque y tracción."
+  },
+  {
+   "rfc": "NAVD911007QX0",
+   "tipo": "Persona física",
+   "nombre": "Diana Navarrete Vela",
+   "correo": "cliente09@example.com",
+   "aviso_privacidad": "2025-02-22",
+   "icp": "Técnico",
+   "sintetico": true,
+   "notas": "Compara consumo y garantía de la batería."
+  },
+  {
+   "rfc": "QUIR860223QX0",
+   "tipo": "Persona física",
+   "nombre": "Rodrigo Quiroz Ibarra",
+   "correo": "cliente10@example.com",
+   "aviso_privacidad": "2025-01-11",
+   "icp": "Técnico",
+   "sintetico": true,
+   "notas": "Entusiasta con dos Mazda 3 del mismo año: ni la marca ni el modelo ni el año los distinguen."
+  }
+ ],
+ "vehiculos": [
+  {
+   "vehiculo_id": "3ZZSYNTH1TX000001",
+   "cliente": "SOTR880412QX0",
+   "placa": "OQI-101-A",
+   "version": "kia-sportage-ex-pack",
+   "plan": "kia-general",
+   "fecha_entrega": "2026-02-14",
+   "km_reportado": 9200,
+   "fecha_km": "2026-12-05",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2026-02-14"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000002",
+   "cliente": "CAME020915QX1",
+   "placa": "A10-OQI",
+   "version": "renault-kwid-outsider",
+   "plan": "renault-hasta-abril-2026",
+   "fecha_entrega": "2025-07-19",
+   "km_reportado": 14800,
+   "fecha_km": "2026-11-20",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-07-19"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH2SX000003",
+   "cliente": "LUBG590227QX0",
+   "placa": "OQI-102-A",
+   "version": "nissan-magnite-advance-mt",
+   "plan": "nissan-general",
+   "fecha_entrega": "2025-05-10",
+   "km_reportado": 11300,
+   "fecha_km": "2026-10-08",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-05-10"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH2TX000004",
+   "cliente": "VIAJ790630QX0",
+   "placa": "OQI-103-A",
+   "version": "nissan-versa-advance-cvt",
+   "plan": "nissan-general",
+   "fecha_entrega": "2026-01-17",
+   "km_reportado": 10400,
+   "fecha_km": "2026-12-10",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2026-01-17"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1RX000005",
+   "cliente": "VIAJ790630QX0",
+   "placa": "A11-OQI",
+   "version": "bmw-serie-3-320i-sport",
+   "plan": "bmw-serie-3",
+   "fecha_entrega": "2023-11-25",
+   "km_reportado": 41200,
+   "fecha_km": "2026-11-30",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2023-11-25"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000006",
+   "cliente": "REOP850118QX0",
+   "placa": "OQI-104-A",
+   "version": "hyundai-tucson-gls-premium",
+   "plan": "hyundai-general",
+   "fecha_entrega": "2025-03-08",
+   "km_reportado": 21500,
+   "fecha_km": "2026-12-01",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-03-08"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000007",
+   "cliente": "REOP850118QX0",
+   "placa": "OQI-105-A",
+   "version": "mazda-mazda-3-sedan-i-sport",
+   "plan": "mazda-hasta-2026",
+   "fecha_entrega": "2025-09-06",
+   "km_reportado": null,
+   "fecha_km": null,
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-09-06"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000008",
+   "cliente": "GAMT720804QX0",
+   "placa": "OQI-106-A",
+   "version": "ford-ranger-xl-doble-cabina",
+   "plan": "ford-ranger",
+   "fecha_entrega": "2025-04-12",
+   "km_reportado": 38900,
+   "fecha_km": "2026-12-12",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-04-12"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1TX000009",
+   "cliente": "RSX150320QX0",
+   "placa": "OQI-201-A",
+   "version": "nissan-versa-sense-mt",
+   "plan": "nissan-general",
+   "fecha_entrega": "2025-08-18",
+   "km_reportado": 64300,
+   "fecha_km": "2026-12-15",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-08-18"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1TX000010",
+   "cliente": "RSX150320QX0",
+   "placa": "OQI-202-A",
+   "version": "nissan-versa-sense-mt",
+   "plan": "nissan-general",
+   "fecha_entrega": "2025-08-18",
+   "km_reportado": 58700,
+   "fecha_km": "2026-12-15",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-08-18"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1TX000011",
+   "cliente": "RSX150320QX0",
+   "placa": "OQI-203-A",
+   "version": "nissan-versa-sense-mt",
+   "plan": "nissan-general",
+   "fecha_entrega": "2025-10-03",
+   "km_reportado": 47100,
+   "fecha_km": "2026-12-15",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-10-03"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000012",
+   "cliente": "BEHS830511QX0",
+   "placa": "OQI-107-A",
+   "version": "ford-ranger-xlt-diesel-4x4",
+   "plan": "ford-ranger",
+   "fecha_entrega": "2025-06-28",
+   "km_reportado": 33600,
+   "fecha_km": "2026-11-28",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-06-28"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000013",
+   "cliente": "NAVD911007QX0",
+   "placa": "A12-OQI",
+   "version": "toyota-corolla-le-hibrido",
+   "plan": "toyota-general",
+   "fecha_entrega": "2025-02-22",
+   "km_reportado": 24700,
+   "fecha_km": "2026-12-03",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-02-22"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000014",
+   "cliente": "QUIR860223QX0",
+   "placa": "OQI-108-A",
+   "version": "mazda-mazda-3-hb-signature-turbo",
+   "plan": "mazda-hasta-2026",
+   "fecha_entrega": "2025-11-29",
+   "km_reportado": 12900,
+   "fecha_km": "2026-12-08",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-11-29"
+  },
+  {
+   "vehiculo_id": "3ZZSYNTH1SX000015",
+   "cliente": "QUIR860223QX0",
+   "placa": "OQI-109-A",
+   "version": "mazda-mazda-3-sedan-i-sport",
+   "plan": "mazda-hasta-2026",
+   "fecha_entrega": "2025-01-11",
+   "km_reportado": 26800,
+   "fecha_km": "2026-12-08",
+   "km_por_mes": 1000,
+   "acepta_mensajes": true,
+   "fecha_consentimiento": "2025-01-11"
+  }
+ ],
+ "guiones": [
+  {
+   "cliente": "Rosa Isela Sosa Tamayo",
+   "icp": "Novato",
+   "compra": {
+    "mensajes": [
+     "hola buenas tardes",
+     "busco un auto familiar"
+    ],
+    "senales": [
+     {
+      "senal": "uso_familiar",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "buenas, ya me toca el servicio de los 10 mil",
+     "se puede en sabado?"
+    ],
+    "rfc": "SOTR880412QX0",
+    "placa": "OQI-101-A",
+    "vehiculo_id": "3ZZSYNTH1TX000001",
+    "razon": "Mantenimiento",
+    "situacion": "Ya le toca el servicio de los 10 mil",
+    "km": "9800",
+    "garantia": "Vigente"
+   }
+  },
+  {
+   "cliente": "Emiliano Cano Medrano",
+   "icp": "Novato",
+   "compra": {
+    "mensajes": [
+     "Buen dia, quiero un carrito para ir al trabajo",
+     "es el primero q compro, no se mucho"
+    ],
+    "senales": [
+     {
+      "senal": "uso_ciudad",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "oigan se me prendio el check engine",
+     "y como que se quiere apagar"
+    ],
+    "rfc": "CAME020915QX1",
+    "placa": "A10-OQI",
+    "vehiculo_id": "3ZZSYNTH1SX000002",
+    "razon": "Falla mecánica",
+    "situacion": "Se prendió el check y como que se quiere apagar",
+    "km": "15 mil",
+    "garantia": "Vigente"
+   }
+  },
+  {
+   "cliente": "Guadalupe Luna Barrera",
+   "icp": "Novato",
+   "compra": {
+    "mensajes": [
+     "hola!!",
+     "algo para mi mamá q la lleve al doctor y al super",
+     "q me recomiendan?"
+    ],
+    "senales": [
+     {
+      "senal": "uso_ciudad",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "hola, el carro es de mi mamá",
+     "le suena un rechinido cuando pasa un tope"
+    ],
+    "rfc": "LUBG590227QX0",
+    "placa": "OQI-102-A",
+    "vehiculo_id": "3ZZSYNTH2SX000003",
+    "razon": "Falla mecánica",
+    "situacion": "Rechinido en la suspensión al pasar un tope",
+    "km": "",
+    "garantia": "Vigente"
+   }
+  },
+  {
+   "cliente": "Jorge Villa Aranda",
+   "icp": "Tradicional",
+   "compra": {
+    "mensajes": [
+     "buenas",
+     "tienen versa 2026?",
+     "en q sale de contado"
+    ],
+    "senales": [
+     {
+      "senal": "modelo_mencionado",
+      "valor": "Versa"
+     },
+     {
+      "senal": "anio_deseado",
+      "valor": "2026"
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "buenas, el bmw trae un golpeteo",
+     "todavia tiene garantia no?"
+    ],
+    "rfc": "VIAJ790630QX0",
+    "placa": "A11-OQI",
+    "vehiculo_id": "3ZZSYNTH1RX000005",
+    "razon": "Falla mecánica",
+    "situacion": "Trae un golpeteo adelante",
+    "km": "42,000 km",
+    "garantia": "Vencida"
+   }
+  },
+  {
+   "cliente": "Paulina Reyes Ocampo",
+   "icp": "Tradicional",
+   "compra": {
+    "mensajes": [
+     "hola ando buscando camioneta",
+     "somos 4, maximo 600 mil"
+    ],
+    "senales": [
+     {
+      "senal": "carroceria_deseada",
+      "valor": "Camioneta"
+     },
+     {
+      "senal": "uso_familiar",
+      "valor": ""
+     },
+     {
+      "senal": "presupuesto_maximo",
+      "valor": "600000"
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "me chocaron en el estacionamiento",
+     "la fascia de atras, tengo fotos del golpe"
+    ],
+    "rfc": "REOP850118QX0",
+    "placa": "OQI-105-A",
+    "vehiculo_id": "3ZZSYNTH1SX000007",
+    "razon": "Hojalatería y pintura",
+    "situacion": "Le pegaron en la fascia trasera; tiene fotos del golpe",
+    "km": "",
+    "garantia": "Por confirmar"
+   }
+  },
+  {
+   "cliente": "Tomás Gallegos Mora",
+   "icp": "Tradicional",
+   "compra": {
+    "mensajes": [
+     "buen dia, busco una ranger",
+     "traigo tope de 800 mil"
+    ],
+    "senales": [
+     {
+      "senal": "modelo_mencionado",
+      "valor": "Ranger"
+     },
+     {
+      "senal": "presupuesto_maximo",
+      "valor": "800000"
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "le toca servicio a la ranger",
+     "ando en obra, solo puedo temprano"
+    ],
+    "rfc": "GAMT720804QX0",
+    "placa": "OQI-106-A",
+    "vehiculo_id": "3ZZSYNTH1SX000008",
+    "razon": "Mantenimiento",
+    "situacion": "Servicio de los 40 mil",
+    "km": "39500",
+    "garantia": "Vigente"
+   }
+  },
+  {
+   "cliente": "Repartos Sintéticos SA de CV",
+   "icp": "Tradicional",
+   "compra": {
+    "mensajes": [
+     "buenas tardes, somos una empresa de reparto",
+     "necesitamos sedanes de maximo 330 mil"
+    ],
+    "senales": [
+     {
+      "senal": "carroceria_deseada",
+      "valor": "Sedán"
+     },
+     {
+      "senal": "presupuesto_maximo",
+      "valor": "330000"
+     },
+     {
+      "senal": "uso_trabajo",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "una de las unidades se jalonea al arrancar"
+    ],
+    "rfc": "RSX150320QX0",
+    "placa": "OQI-201-A",
+    "vehiculo_id": "3ZZSYNTH1TX000009",
+    "razon": "Falla mecánica",
+    "situacion": "La unidad se jalonea al arrancar",
+    "km": "64500",
+    "garantia": "Vencida"
+   }
+  },
+  {
+   "cliente": "Sergio Benítez Huerta",
+   "icp": "Técnico",
+   "compra": {
+    "mensajes": [
+     "buenas",
+     "pickup diesel 4x4",
+     "minimo 400 nm, es para jalar remolque"
+    ],
+    "senales": [
+     {
+      "senal": "carroceria_deseada",
+      "valor": "Pick-up"
+     },
+     {
+      "senal": "combustible_deseado",
+      "valor": "Diésel"
+     },
+     {
+      "senal": "torque_alto",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "cascabelea cuando agarra temperatura",
+     "va cargada en subida"
+    ],
+    "rfc": "BEHS830511QX0",
+    "placa": "OQI-107-A",
+    "vehiculo_id": "3ZZSYNTH1SX000012",
+    "razon": "Falla mecánica",
+    "situacion": "Cascabelea cuando agarra temperatura, con carga y en subida",
+    "km": "34,100",
+    "garantia": "Vigente"
+   }
+  },
+  {
+   "cliente": "Diana Navarrete Vela",
+   "icp": "Técnico",
+   "compra": {
+    "mensajes": [
+     "tienen la hibrida?",
+     "cuanto da real en ciudad km/l"
+    ],
+    "senales": [
+     {
+      "senal": "combustible_deseado",
+      "valor": "Híbrido"
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "quiero agendar afinacion mayor del hibrido"
+    ],
+    "rfc": "NAVD911007QX0",
+    "placa": "A12-OQI",
+    "vehiculo_id": "3ZZSYNTH1SX000013",
+    "razon": "Mantenimiento",
+    "situacion": "Afinación mayor del híbrido",
+    "km": "25000",
+    "garantia": "Por confirmar"
+   }
+  },
+  {
+   "cliente": "Rodrigo Quiroz Ibarra",
+   "icp": "Técnico",
+   "compra": {
+    "mensajes": [
+     "busco algo automatico con buenos caballos",
+     "q jale en carretera"
+    ],
+    "senales": [
+     {
+      "senal": "transmision_deseada",
+      "valor": "Automática"
+     },
+     {
+      "senal": "potencia_alta",
+      "valor": ""
+     }
+    ]
+   },
+   "taller": {
+    "mensajes": [
+     "traigo desgaste raro en el clutch del aire",
+     "es el mazda 3 2025"
+    ],
+    "rfc": "QUIR860223QX0",
+    "placa": "OQI-108-A",
+    "vehiculo_id": "3ZZSYNTH1SX000014",
+    "razon": "Falla mecánica",
+    "situacion": "Ruido en el clutch del compresor de aire",
+    "km": "13200",
+    "garantia": "Vigente"
+   }
+  }
+ ]
+}
