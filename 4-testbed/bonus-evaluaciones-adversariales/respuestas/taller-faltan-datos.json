@@ -1,0 +1,7 @@
+{
+  "codigo": "FALTAN_DATOS",
+  "mensaje": "Con gusto te ayudo. Me faltan algunos datos para registrar tu visita al taller.",
+  "faltan": [
+    "fecha_hora_deseada"
+  ]
+}

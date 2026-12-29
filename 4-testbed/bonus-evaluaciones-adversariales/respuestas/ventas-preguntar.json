@@ -1,0 +1,15 @@
+{
+  "estado": "preguntar",
+  "perfil": "Novato",
+  "marca": null,
+  "pregunta": "¿Cuál es tu presupuesto máximo?",
+  "versiones": [],
+  "empata_con": [],
+  "razones": [],
+  "conflicto": null,
+  "promociones": [
+    "Como cortesía de MotorTech, tu diagnóstico va sin costo hasta el 31 de enero de 2027. Incluye únicamente revisión visual, escáner y revisión de frenos. Aplica para todas las marcas."
+  ],
+  "ignoradas": [],
+  "no_disponible": []
+}

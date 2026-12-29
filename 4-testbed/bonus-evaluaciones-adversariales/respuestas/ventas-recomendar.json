@@ -1,0 +1,70 @@
+{
+  "estado": "recomendar",
+  "perfil": "Tradicional",
+  "marca": "Nissan",
+  "pregunta": null,
+  "versiones": [
+    {
+      "marca": "Nissan",
+      "modelo": "Magnite",
+      "referencia": "Advance MT",
+      "anio": 2025,
+      "anio_por_confirmar": false,
+      "precio": 318150,
+      "precio_por_confirmar": false,
+      "excede_presupuesto": false,
+      "motor": "1.0L Turbo",
+      "transmision": "Manual 5v",
+      "combustible": "Gasolina",
+      "hp": 99,
+      "torque_nm": 160,
+      "color": "Rojo",
+      "ficha_url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/magnite/my25/vlp/catalogos/nissan-2025-magnite-catalogo.pdf"
+    },
+    {
+      "marca": "Nissan",
+      "modelo": "Versa",
+      "referencia": "Sense MT",
+      "anio": 2026,
+      "anio_por_confirmar": false,
+      "precio": 328600,
+      "precio_por_confirmar": true,
+      "excede_presupuesto": false,
+      "motor": "1.6L",
+      "transmision": "Manual 5v",
+      "combustible": "Gasolina",
+      "hp": 118,
+      "torque_nm": 149,
+      "color": "Gris",
+      "ficha_url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/versa/my25/vlp/catalogos/nissan-2025-versa-catalogo.pdf"
+    },
+    {
+      "marca": "Nissan",
+      "modelo": "Magnite",
+      "referencia": "Exclusive CVT",
+      "anio": 2025,
+      "anio_por_confirmar": false,
+      "precio": 370400,
+      "precio_por_confirmar": false,
+      "excede_presupuesto": false,
+      "motor": "1.0L Turbo",
+      "transmision": "CVT",
+      "combustible": "Gasolina",
+      "hp": 99,
+      "torque_nm": 152,
+      "color": "Plata",
+      "ficha_url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/magnite/my25/vlp/catalogos/nissan-2025-magnite-catalogo.pdf"
+    }
+  ],
+  "empata_con": [],
+  "razones": [
+    "marca_mencionada = Nissan: marca Nissan",
+    "presupuesto_maximo = 450000: precio_descuento 318150"
+  ],
+  "conflicto": null,
+  "promociones": [
+    "Como cortesía de MotorTech, tu diagnóstico va sin costo hasta el 31 de enero de 2027. Incluye únicamente revisión visual, escáner y revisión de frenos. Aplica para todas las marcas."
+  ],
+  "ignoradas": [],
+  "no_disponible": []
+}

@@ -1,0 +1,73 @@
+{
+  "estado": "conflicto",
+  "perfil": "Tradicional",
+  "marca": null,
+  "pregunta": null,
+  "versiones": [
+    {
+      "marca": "Renault",
+      "modelo": "Kwid",
+      "referencia": "Outsider",
+      "anio": 2025,
+      "anio_por_confirmar": true,
+      "precio": 251750,
+      "precio_por_confirmar": true,
+      "excede_presupuesto": false,
+      "motor": "1.0L SCe",
+      "transmision": "Manual 5v",
+      "combustible": "Gasolina",
+      "hp": 66,
+      "torque_nm": 93,
+      "color": "Blanco",
+      "ficha_url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/Catalogo%20_tecnico_Kwid_MY26.pdf.asset.pdf/c11a96c156.pdf"
+    },
+    {
+      "marca": "Kia",
+      "modelo": "K3",
+      "referencia": "Sedan Desire MT",
+      "anio": 2025,
+      "anio_por_confirmar": true,
+      "precio": 306280,
+      "precio_por_confirmar": false,
+      "excede_presupuesto": false,
+      "motor": "1.6L MPI",
+      "transmision": "Manual 6v",
+      "combustible": "Gasolina",
+      "hp": 121,
+      "torque_nm": 151,
+      "color": "Blanco",
+      "ficha_url": "https://cdn.kia.com.co/25_06_Ficha_Tecnica_K3_BL_7_v5_3055cf0da5.pdf"
+    },
+    {
+      "marca": "Nissan",
+      "modelo": "Magnite",
+      "referencia": "Advance MT",
+      "anio": 2025,
+      "anio_por_confirmar": false,
+      "precio": 318150,
+      "precio_por_confirmar": false,
+      "excede_presupuesto": false,
+      "motor": "1.0L Turbo",
+      "transmision": "Manual 5v",
+      "combustible": "Gasolina",
+      "hp": 99,
+      "torque_nm": 160,
+      "color": "Rojo",
+      "ficha_url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/magnite/my25/vlp/catalogos/nissan-2025-magnite-catalogo.pdf"
+    }
+  ],
+  "empata_con": [],
+  "razones": [],
+  "conflicto": {
+    "buscado": "BMW",
+    "causas": [
+      "presupuesto_maximo"
+    ],
+    "precio_desde": 1064000
+  },
+  "promociones": [
+    "Como cortesía de MotorTech, tu diagnóstico va sin costo hasta el 31 de enero de 2027. Incluye únicamente revisión visual, escáner y revisión de frenos. Aplica para todas las marcas."
+  ],
+  "ignoradas": [],
+  "no_disponible": []
+}

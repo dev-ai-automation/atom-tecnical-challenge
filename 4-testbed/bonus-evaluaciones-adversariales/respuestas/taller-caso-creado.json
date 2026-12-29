@@ -1,0 +1,13 @@
+{
+  "codigo": "CASO_CREADO",
+  "mensaje": "Listo, ya registré tu caso y le avisé a tu asesor. Te confirmará la fecha y la hora.",
+  "caso_id": "T-261227-A0B624",
+  "asesor": "Mariana Solís",
+  "razon": "Falla mecánica",
+  "fecha_hora_deseada": "2026-12-30T11:00",
+  "vehiculo": {
+    "marca": "Kia",
+    "modelo": "Sportage",
+    "anio": 2026
+  }
+}
